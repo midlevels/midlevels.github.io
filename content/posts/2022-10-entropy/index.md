@@ -1,12 +1,10 @@
 ---
 title: Entropy
-date: 2022-10-29T00:00:00.000Z
+date: "2022-10-29T00:00:00.000Z"
 writer: Thomas Pynchon
-excerpt: >-
-  explores the concept of disorder through a chaotic New Year's Eve party; other
-  stories included in the volume
+excerpt: ">-"
 tags:
-  - short stories
+  - short-stories
   - american
   - hkbc
   - reading
