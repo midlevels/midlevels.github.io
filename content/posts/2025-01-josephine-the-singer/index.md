@@ -4,11 +4,10 @@ date: 2025-01-14
 writer: Franz Kafka
 tags:
   - fiction
-  - short stories
+  - short-stories
   - hkbc
   - reading
-excerpt: Narrated by fellow mouse, who reflects on Josephine's (a mouse) significance within their society. 
-
+excerpt: "Narrated by fellow mouse, who reflects on Josephine's (a mouse) significance within their society."
 ---
 
 "Josephine the Singer, or the Mouse Folk" is a poignant short story by Franz Kafka that centers on Josephine, a mouse celebrated for her singing talent. Within the community of the Mouse Folk, her performances are seen as a source of joy and unity, yet they also reveal deeper themes of identity, art, and existential struggle.
