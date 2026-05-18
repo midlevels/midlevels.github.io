@@ -1,18 +1,11 @@
 ---
 title: Kindred
-date: 2016-08-02T00:00:00.000Z
+date: "2016-08-02T00:00:00.000Z"
 writer: Octavia Butler
-bio: >-
-  Octavia Estelle Butler (June 22, 1947 – February 24, 2006) was an American
-  science fiction and speculative fiction author who won several awards for her
-  works, including Hugo, Locus, and Nebula awards. In 1995, Butler became the
-  first science-fiction writer to receive a MacArthur Fellowship.
-excerpt: >-
-  Dana, a young Black American, and her white husband, Kevin, moving into their
-  new home. Suddenly, Dana is yanked back in time to a Maryland plantation in
-  the early 19th century.
+bio: ">-"
+excerpt: ">-"
 tags:
-  - science fiction
+  - science-fiction
   - american
   - fiction
   - hkbc
