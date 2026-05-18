@@ -1,16 +1,13 @@
 ---
 title: Riding Toward Everywhere
-date: 2018-11-04T00:00:00.000Z
+date: "2018-11-04T00:00:00.000Z"
 writer: William T. Vollman
-bio: >-
-  William Tanner Vollmann (born July 28, 1959) is an American novelist,
-  journalist, war correspondent, short story writer and essayist. He won the
-  2005 National Book Award for Fiction with the novel Europe Central.
+bio: ">-"
 excerpt: Delves into the history and culture of train hopping. Excellent writing.
 tags:
   - american
   - non-fiction
-  - travel writing
+  - travel-writing
   - reading
 ---
 
