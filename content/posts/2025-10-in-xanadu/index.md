@@ -1,20 +1,14 @@
 ---
 title: In Xanadu
-date: 2025-10-04T00:00:00.000Z
+date: "2025-10-04T00:00:00.000Z"
 writer: William Dalrymple
-bio: >-
-  William Benedict Hamilton-Dalrymple (born 20 March 1965) is a Scottish
-  historian, art historian, indologist, curator, broadcaster, critic and author.
-  [And co-host of the Empire podcast.]
-excerpt: >-
-  Scottish historian William Dalrymple, uses older historic narratives and maps
-  to help guide him and fellow travelers from the Holy Land to Xanadu (Shan-tu,
-  just north of Beijing).
+bio: ">-"
+excerpt: ">-"
 tags:
   - china
   - non-fiction
   - reading
-  - travel writing
+  - travel-writing
 ---
 
 A travel adventure to commemorate Marco Polo's journey along the Silk Road, Scottish historian (Cambridge student at the time he took this journey), William Dalrymple, uses older historic narratives and maps to help guide him and fellow travelers from the Holy Land to Xanadu (Shan-tu, just north of Beijing). 
