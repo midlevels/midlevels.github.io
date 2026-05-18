@@ -1,22 +1,14 @@
 ---
 title: The Narrow Road to the Deep North
-date: 2026-01-27T00:00:00.000Z
+date: "2026-01-27T00:00:00.000Z"
 writer: Matsuo Bashō
-bio: >-
-  Matsuo Bashō (松尾 芭蕉; Japanese pronunciation: [ma.tsɯ.o (|) ba.ɕoː], 1644 –
-  November 28, 1694); born Matsuo Kinsaku (松尾 金作), later known as Matsuo Chūemon
-  Munefusa (松尾 忠右衛門 宗房) was the most famous Japanese poet of the Edo period.
-  During his lifetime, Bashō was recognized for his works in the collaborative
-  haikai no renga form; today, after centuries of commentary, he is recognized
-  as the greatest master of haiku (then called hokku). He is also well known for
-  his travel essays beginning with Records of a Weather-Exposed Skeleton (1684),
-  written after his journey west to Kyoto and Nara.
-excerpt: 'A half poetic, half discursive travel journal by the inventor of the haiku.'
+bio: ">-"
+excerpt: "A half poetic, half discursive travel journal by the inventor of the haiku."
 tags:
   - reading
   - japan
   - japanese
-  - travel writing
+  - travel-writing
 ---
 
 Matsuo Bashō’s The Narrow Road to the Deep North (Oku no Hosomichi) is a poetic travel narrative recounting his 1689 journey from Edo (modern Tokyo) into Japan’s remote northern interior. Written in a refined blend of prose and haiku known as haibun, the work records not only the physical stages of his journey but also a spiritual pilgrimage shaped by Zen Buddhism, literary memory, and a deep sensitivity to impermanence. Though the narrative is relatively brief, it distills vast emotional and philosophical depth into its spare language.
