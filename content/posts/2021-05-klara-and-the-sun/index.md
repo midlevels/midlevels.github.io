@@ -1,31 +1,15 @@
 ---
 title: Klara and the Sun
-date: 2021-05-08T00:00:00.000Z
+date: "2021-05-08T00:00:00.000Z"
 writer: Kazuo Ishiguro
-bio: >-
-  Sir Kazuo Ishiguro (born 8 November 1954) is a Japanese-born British novelist,
-  screenwriter, musician, and short-story writer. He is one of the most
-  critically acclaimed contemporary fiction authors writing in English, having
-  been awarded several major literary prizes, including the 2017 Nobel Prize in
-  Literature. In its citation, the Swedish Academy described Ishiguro as a
-  writer "who, in novels of great emotional force, has uncovered the abyss
-  beneath our illusory sense of connection with the world". Ishiguro was born in
-  Nagasaki, Japan, and moved to Britain in 1960 with his parents when he was
-  five. His first two novels, A Pale View of Hills and An Artist of the Floating
-  World, were noted for their explorations of Japanese identity and their
-  mournful tone. He has since explored themes more typically associated with
-  science fiction and historical fiction, while continuing a focus on the
-  outsider's perspective, the search for an unattainable truth, and the sense of
-  recent history as a spider's web in which humans vainly struggle.
-excerpt: >-
-  Kazuo Ishiguro sets _Klara and the Sun_ in a dystopian future when some
-  children are genetically engineered for enhanced academic ability.
+bio: ">-"
+excerpt: ">-"
 tags:
   - fiction
   - british
   - hkbc
   - reading
-  - science fiction
+  - science-fiction
 ---
 
 Kazuo Ishiguro sets _Klara and the Sun_ in a dystopian future when some children are genetically engineered for enhanced academic ability. On-screen tutors provide educations. Society limits socialization so parents who can afford it often buy their children androids as companions. Klara, one such android companion, is the narrator of the book.
