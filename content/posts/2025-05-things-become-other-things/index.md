@@ -1,17 +1,16 @@
 ---
 title: Things Become Other Things
-date: 2025-05-14T00:00:00.000Z
+date: "2025-05-14T00:00:00.000Z"
 writer: Craig Mod
-excerpt: >-
-  The walk and the environs are the stage settings for the people Mod
-  encounters, who share this forgotten land south of Nara - the Kii peninsula.
+excerpt: ">-"
 tags:
   - non-fiction
   - reading
-  - travel writing
+  - travel-writing
   - japan
 og_image: og_image.jpg
 ---
+
 This is a great book to own in its physical form, as numerous photos are interspersed throughout the essays on the natural beauty of Japan's Kii Peninsula and its disappearing villages and life. 
 
 A map plots Mod's route along the eastern coastline, through once-thriving villages, many now reduced in many areas to a few kissas (akin to diners, though much smaller and offering a far sparser menu than their counterparts in, say, New Jersey), some ryokans here and there, and industry mainly focused on fishing and lumber. 
@@ -22,4 +21,4 @@ The walk and the environs are the stage settings for the people Mod encounters, 
 
 However, the real arc of this story/trek is this: the book is a personal love letter to a childhood friend, who was murdered at the age of seventeen. Hiking has been how Mod comes to terms with his friend's violent end. A certain political or societal undercurrent is always in the background, as well, comparing America's culture of violence and individualism with the peaceful nature of Japanese culture he has lived in for the past two decades. Sometimes, it is quite overt.
 
-> Today, I feel nothing like an "expat," that word of extreme privilege applied to Westerners moving east, a word charged with connotations of asymmetric power, of non-permanence, of elevation above and immunity from local laws and customs, of your "home" being better, a place to which you'd obviously return. …How can you say a country "loves" you without providing healthcare? When the schools are criminally underfunded? It took me a while to see this clearly, though. But the more I looked, the more my norms were reconfigured, the clearer it became: Here was a place where people were taken care of by the greater whole. 
+> Today, I feel nothing like an "expat," that word of extreme privilege applied to Westerners moving east, a word charged with connotations of asymmetric power, of non-permanence, of elevation above and immunity from local laws and customs, of your "home" being better, a place to which you'd obviously return. …How can you say a country "loves" you without providing healthcare? When the schools are criminally underfunded? It took me a while to see this clearly, though. But the more I looked, the more my norms were reconfigured, the clearer it became: Here was a place where people were taken care of by the greater whole.
