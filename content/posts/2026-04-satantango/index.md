@@ -1,12 +1,8 @@
 ---
 title: Satantango
-date: 2026-04-17T07:55:00.000Z
+date: "2026-04-17T07:55:00+08:00"
 writer: László Krasznahorkai
-bio: "László Krasznahorkai (born 5 January 1954) is a Hungarian writer, novelist and screenwriter. Krasznahorkai is known for his difficult and demanding novels, often labeled postmodern, which explore dystopian and melancholic themes. Several of his works, including his novels *Satantango* (1985) and *The Melancholy of Resistance* (1989), have been adapted into feature films by the director Béla Tarr.\r\n\r\nIn 2025, he was awarded the Nobel Prize in Literature \"for his compelling and visionary oeuvre that, in the midst of apocalyptic terror, reaffirms the power of art\"."
-excerpt: >-
-  The novel is set in a desolate, rain-slicked landscape where the inhabitants
-  are trapped in a state of perpetual decay, waiting for a miracle or a
-  catastrophe.
+excerpt: "László Krasznahorkai’s Satantango is a bleak, labyrinthine masterpiece that captures the slow-motion collapse of a Hungarian collective farm."
 tags:
   - hkbc
   - reading
