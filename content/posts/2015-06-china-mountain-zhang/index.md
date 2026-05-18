@@ -1,16 +1,12 @@
 ---
 title: China Mountain Zhang
-date: 2015-06-30T00:00:00.000Z
+date: "2015-06-30T00:00:00.000Z"
 writer: Maureen McHugh
-bio: >-
-  Maureen F. McHugh (born February 13, 1959) is an American science fiction and
-  fantasy writer.
-excerpt: >-
-  The novel follows the life of Zhang Zhong Shan, a young man living in New York
-  City. Chinese culture now influences most aspects of life.
+bio: ">-"
+excerpt: ">-"
 tags:
   - american
-  - science fiction
+  - science-fiction
   - fiction
   - hkbc
   - reading
