@@ -1,15 +1,13 @@
 ---
 title: Pastoralia
-date: 2024-03-19T00:00:00.000Z
+date: "2024-03-19T00:00:00.000Z"
 writer: George Saunders
 tags:
   - hkbc
   - reading
-  - short stories
+  - short-stories
   - american
-excerpt: >-
-  My favorite collection of Saunders' short stories until Tenth of December came
-  out.
+excerpt: ">-"
 ---
 
 George Saunders published _Pastoralia_ in 2000. The collection consists of six stories, each exploring themes of consumerism, capitalism, and the complexities of human relationships.
