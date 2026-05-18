@@ -1,13 +1,13 @@
 ---
 title: A Swim in the Pond in the Rain
-date: 2020-01-21T00:00:00.000Z
+date: "2020-01-21T00:00:00.000Z"
 writer: George Saunders
 excerpt: Close readings of a selection of Russian short stories
 tags:
   - essays
   - american
   - non-fiction
-  - literary criticism
+  - literary-criticism
   - reading
 ---
 
