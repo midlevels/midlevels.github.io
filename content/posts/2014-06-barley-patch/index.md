@@ -3,10 +3,16 @@ title: Barley Patch
 date: 2014-06-23
 writer: Gerald Murnane
 tags:
-  - fiction
-  - australian
-  - reading
-excerpt: A contemplative and introspective work that delves into themes of memory, imagination, and the nature of storytelling.
+- fiction
+- australian
+- reading
+excerpt: A contemplative and introspective work that delves into themes of memory,
+  imagination, and the nature of storytelling.
+bio: Gerald Murnane (born 25 February 1939) is an Australian novelist, short story
+  writer, poet and essayist. He has won acclaim for his distinctive prose and exploration
+  of memory, perception, identity and the Australian landscape, often blurring fiction
+  and autobiography in the process. Murnane has published 14 books between 1974 and
+  2021, perhaps his best-known being the 1982 novel The Plains.
 ---
 
 Gerald Murnane published _Barley Patch_ in 2009. It is a contemplative and introspective work that delves into themes of memory, imagination, and the nature of storytelling.

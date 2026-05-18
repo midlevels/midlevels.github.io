@@ -4,10 +4,17 @@ date: 2025-01-13
 og_image: og_image.jpg
 writer: R.K. Narayan
 tags:
-  - fiction
-  - indian
-  - reading
-excerpt: A young man falls for a dancer and in promoting her falls into debt, and finally prison. The novel starts with his release from prison. 
+- fiction
+- indian
+- reading
+excerpt: A young man falls for a dancer and in promoting her falls into debt, and
+  finally prison. The novel starts with his release from prison.
+bio: Rasipuram Krishnaswami Narayanaswami (10 October 1906 – 13 May 2001), better
+  known as R. K. Narayan, was an Indian writer and novelist known for his work set
+  in the fictional South Indian town of Malgudi. He was a leading author of early
+  Indian literature in English along with Mulk Raj Anand and Raja Rao. In 1980, he
+  was awarded the AC Benson Medal by the Royal Society of Literature, and in 1981
+  he was made Honorary Member of the American Academy and Institute of Arts and Letters.
 ---
 
 The Guide follows the life of Raju, a charming and ambitious young man who starts as a tour guide in the fictional town of Malgudi (Narayan has written many stories set in Malgudi). Raju's life takes a turn when he meets Rosie, a talented dancer married to the wealthy but neglectful archaeologist, whom Raju gives the name Marco after a well-known adventurer. Captivated by her passion and beauty, Raju becomes romantically involved with Rosie, leading to her decision to leave Marco. Together, they pursue her dancing career, with Raju managing her performances and helping her gain recognition.

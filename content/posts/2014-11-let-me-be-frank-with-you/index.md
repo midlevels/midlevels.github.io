@@ -3,10 +3,19 @@ title: Let Me Be Frank With You
 date: 2014-11-05
 writer: Richard Ford
 tags:
-  - fiction
-  - american
-  - reading
-excerpt: The book serves as a sequel to Richard Ford's previous novels, The Sportswriter, Independence Day, and The Lay of the Land.
+- fiction
+- american
+- reading
+excerpt: The book serves as a sequel to Richard Ford's previous novels, The Sportswriter,
+  Independence Day, and The Lay of the Land.
+bio: "Richard Ford (born February 16, 1944) is an American novelist and short story\
+  \ author and writer of a series of novels featuring the character Frank Bascombe.\
+  \ Ford's first collection of short stories, Rock Springs, was published in 1987.\r\
+  \nIn the United States, Ford received the 1996 Pulitzer Prize for his novel Independence\
+  \ Day. In Spain, he won the Princess of Asturias Award for 2016. In 2018, Ford received\
+  \ the Park Kyong-ni Prize, an international literary award from South Korea. His\
+  \ novel Wildlife was adapted into a 2018 film of the same name, and in 2023 Ford\
+  \ published Be Mine, his fifth work of fiction chronicling the life of Frank Bascombe."
 ---
 
 _Let Me Be Frank with You_ (_LMBFWY_) is a novel by American author Richard Ford and published in 2014. _LMBFWY_ is a collection of interconnected stories featuring Frank Bascombe. Bascombe is a middle-aged retired sportswriter and real estate agent living in New Jersey.

@@ -3,10 +3,17 @@ title: Bleeding Edge
 date: 2013-09-16
 writer: Thomas Pynchon
 tags:
-  - fiction
-  - american
-  - reading
-excerpt: Forensic accountant Maxine Tarnow metaphorically reviews the books of post-9/11 weird cybercultures.
+- fiction
+- american
+- reading
+excerpt: Forensic accountant Maxine Tarnow metaphorically reviews the books of post-9/11
+  weird cybercultures.
+bio: Thomas Ruggles Pynchon Jr. (born May 8, 1937) is an American novelist. He is
+  known for his dense, complex works of postmodern fiction, which are distinguished
+  by their paranoid tone, absurd humor, and references to history, art, science, and
+  popular culture. He is widely regarded as one of the greatest American novelists.
+  Pynchon is notoriously reclusive. Few photographs of him have been published, and
+  rumors about his location and identity have circulated since the 1960s.
 ---
 
 _Bleeding Edge_ is a novel written by Thomas Pynchon and published in 2013. Set in NYC in the aftermath of the September 11 attacks, we follow fraud investigator and mother Maxine Tarnow. She becomes entangled in a vast conspiracy involving technology, finance, and the shadowy forces of the digital age.

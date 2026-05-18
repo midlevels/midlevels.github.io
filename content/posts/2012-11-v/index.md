@@ -3,10 +3,17 @@ title: V.
 date: 2012-11-03
 writer: Thomas Pynchon
 tags:
-  - fiction
-  - american
-  - reading
-excerpt: A dizzying and complex novel with two interwoven narratives that take us through numerous adventures of a particular era in European history.
+- fiction
+- american
+- reading
+excerpt: A dizzying and complex novel with two interwoven narratives that take us
+  through numerous adventures of a particular era in European history.
+bio: Thomas Ruggles Pynchon Jr. (born May 8, 1937) is an American novelist. He is
+  known for his dense, complex works of postmodern fiction, which are distinguished
+  by their paranoid tone, absurd humor, and references to history, art, science, and
+  popular culture. He is widely regarded as one of the greatest American novelists.
+  Pynchon is notoriously reclusive. Few photographs of him have been published, and
+  rumors about his location and identity have circulated since the 1960s.
 ---
 
 Thomas Pynchon wrote *V.* in 1963. The narrative follows two interconnected storylines that unfold across time and continents.

@@ -3,11 +3,22 @@ title: The Gold Bug
 date: 2015-03-12
 writer: Edgar Allen Poe
 tags:
-  - american
-  - fiction
-  - short-stories
-  - reading
-excerpt:  …the adventure of an unnamed narrator and his eccentric friend, William Legrand, as they search for buried treasure.
+- american
+- fiction
+- short-stories
+- reading
+excerpt: …the adventure of an unnamed narrator and his eccentric friend, William Legrand,
+  as they search for buried treasure.
+bio: Edgar Allan Poe (January 19, 1809 – October 7, 1849) was an American writer,
+  poet, editor, and literary critic who is best known for his poetry and short stories,
+  particularly his tales involving mystery and the macabre. He is widely regarded
+  as one of the central figures of Romanticism and Gothic fiction in the United States
+  and of early American literature. Poe was one of the country's first successful
+  practitioners of the short story, and is generally considered to be one of the pioneers
+  of the detective fiction genre. In addition, he is credited with contributing significantly
+  to the emergence of science fiction ("The Unparalleled Adventures of One Hans Pfaal").
+  He is the first well-known American writer to earn a living exclusively through
+  writing, which resulted in a financially difficult life and career.
 ---
 
 "The Gold Bug" is a short story written by Edgar Allan Poe. It follows the adventure of an unnamed narrator and his eccentric friend, William Legrand, as they search for buried treasure.

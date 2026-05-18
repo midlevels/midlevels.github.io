@@ -2,11 +2,18 @@
 title: The Pole
 date: 2023-10-17
 tags:
-  - fiction
-  - south-african
-  - reading
+- fiction
+- south-african
+- reading
 writer: J.M. Coetzee
-excerpt: A Polish pianist with an unpronounceable last name (let's call him W) comes to give a recital in Barcelona.
+excerpt: A Polish pianist with an unpronounceable last name (let's call him W) comes
+  to give a recital in Barcelona.
+bio: John Maxwell Coetzee (born 9 February 1940) is a South African and Australian
+  novelist, essayist, linguist, and translator. The recipient of the 2003 Nobel Prize
+  in Literature, Coetzee is one of the most critically acclaimed and decorated authors
+  in the English language. He has won the Booker Prize (twice), the CNA Literary Award
+  (thrice), the Jerusalem Prize, the Prix Femina étranger, and The Irish Times International
+  Fiction Prize, and holds a number of other awards and honorary doctorates.
 ---
 
 A Polish pianist with an unpronounceable last name (let's call him W) comes to give a recital in Barcelona. The usual well-heeled arts volunteers, including one Beatriz, arranged the recital. Beatriz, whose name immediately resonates with Dante's muse, Beatrice, will find herself in similar circumstances but will turn the tables before all is said.

@@ -3,10 +3,14 @@ title: Burning Secret
 date: 2014-04-17
 writer: Stefan Zweig
 tags:
-  - fiction
-  - austrian
-  - reading
-excerpt: The central focus of the novella is the relationship that develops between Edgar and a man named Baron von Aschenbach.
+- fiction
+- austrian
+- reading
+excerpt: The central focus of the novella is the relationship that develops between
+  Edgar and a man named Baron von Aschenbach.
+bio: Stefan Zweig (28 November 1881 – 22 February 1942) was an Austrian writer. At
+  the height of his literary career in the 1920s and 1930s, he was one of the most
+  widely translated and popular writers in the world.
 ---
 
 _Burning Secret_ is a novella written by Stefan Zweig. Set in an Austrian resort in the early 20th century, the story involves young Edgar and his mother. The two are spending their summer vacation at the hotel.

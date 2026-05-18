@@ -3,11 +3,16 @@ title: Liberation Day
 date: 2023-04-17
 writer: George Saunders
 tags:
-  - short-stories
-  - american
-  - fiction
-  - reading
-excerpt: A collection of prismatic, resonant stories that encompass joy and despair, oppression and revolution…
+- short-stories
+- american
+- fiction
+- reading
+excerpt: A collection of prismatic, resonant stories that encompass joy and despair,
+  oppression and revolution…
+bio: 'George Saunders (born December 2, 1958) is an American writer. He is best known
+  for his short stories and his novel Lincoln in the Bardo (2017), which won the Booker
+  Prize. Saunders''s short stories have been published as several collections, including
+  CivilWarLand in Bad Decline (1996) and Tenth of December: Stories (2013).'
 ---
 
 Saunders continues to challenge and surprise in his latest book of stories: _Liberation Day_. A collection of prismatic, resonant stories that encompass joy and despair, oppression and revolution, bizarre fantasy and brutal reality.

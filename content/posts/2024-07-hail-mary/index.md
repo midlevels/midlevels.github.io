@@ -3,10 +3,16 @@ title: Hail Mary
 writer: Andy Weir
 date: 2024-07-27
 tags:
-  - reading
-  - american
-  - science fiction
+- reading
+- american
+- science fiction
 excerpt: Hard sci-fi from the author of The Martian.
+bio: Andy Weir (b. 1972) was born in Davis, California, and grew up in Livermore,
+  California. His father, John Weir, was a physicist at Lawrence Livermore National
+  Laboratory, and his mother was an electrical engineer. He was an only child, and
+  his parents divorced when he was 8. Weir grew up reading classic science fiction
+  such as the works of Arthur C. Clarke and Isaac Asimov. At the age of 15, he began
+  working as a computer programmer for Sandia.
 ---
 
 Saying too much here would definitely introduce spoilers, so I'll limit my comments to the following bullet points:

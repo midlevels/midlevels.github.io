@@ -1,15 +1,20 @@
 ---
 title: Entropy
-date: 2022-10-29T00:00:00.000Z
+date: 2022-10-29 00:00:00+00:00
 writer: Thomas Pynchon
-excerpt: >-
-  explores the concept of disorder through a chaotic New Year's Eve party; other
-  stories included in the volume
+excerpt: explores the concept of disorder through a chaotic New Year's Eve party;
+  other stories included in the volume
 tags:
-  - short-stories
-  - american
-  - hkbc
-  - reading
+- short-stories
+- american
+- hkbc
+- reading
+bio: Thomas Ruggles Pynchon Jr. (born May 8, 1937) is an American novelist. He is
+  known for his dense, complex works of postmodern fiction, which are distinguished
+  by their paranoid tone, absurd humor, and references to history, art, science, and
+  popular culture. He is widely regarded as one of the greatest American novelists.
+  Pynchon is notoriously reclusive. Few photographs of him have been published, and
+  rumors about his location and identity have circulated since the 1960s.
 ---
 
 Thomas Pynchon wrote _Slow Learner,_ a collection of stories, which was published in 1984, which includes the story Entropy. The collection includes five stories written during his formative years as a writer, spanning the period from 1958 to 1964. Our book group focused on the one story in particular: Entropy.

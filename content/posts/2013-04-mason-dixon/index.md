@@ -3,10 +3,18 @@ title: Mason & Dixon
 date: 2013-04-30
 writer: Thomas Pynchon
 tags:
-  - american
-  - fiction
-  - reading
-excerpt: Written in the vernacular of 18th century English, this book follows the British pair of scientists as they plot the geographical course of history in the so-called new world.
+- american
+- fiction
+- reading
+excerpt: Written in the vernacular of 18th century English, this book follows the
+  British pair of scientists as they plot the geographical course of history in the
+  so-called new world.
+bio: Thomas Ruggles Pynchon Jr. (born May 8, 1937) is an American novelist. He is
+  known for his dense, complex works of postmodern fiction, which are distinguished
+  by their paranoid tone, absurd humor, and references to history, art, science, and
+  popular culture. He is widely regarded as one of the greatest American novelists.
+  Pynchon is notoriously reclusive. Few photographs of him have been published, and
+  rumors about his location and identity have circulated since the 1960s.
 ---
 
 Pynchon's *Mason & Dixon* follows the adventures of two historical figures, Charles Mason and Jeremiah Dixon. The two were surveyors and astronomers tasked with establishing the boundary line between Pennsylvania and Maryland in the 18th century.

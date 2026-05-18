@@ -1,12 +1,20 @@
 ---
 title: The Magic Mountain
-date: 2022-02-16T00:00:00.000Z
+date: 2022-02-16 00:00:00+00:00
 writer: Thomas Mann
-excerpt: The novel's setting is an exclusive tuberculosis sanatorium in the Swiss Alps.
+excerpt: The novel's setting is an exclusive tuberculosis sanatorium in the Swiss
+  Alps.
 tags:
-  - fiction
-  - german
-  - reading
+- fiction
+- german
+- reading
+bio: Paul Thomas Mann (6 June 1875 – 12 August 1955) was a German novelist, short
+  story writer, social critic, philanthropist, essayist, and the 1929 Nobel Prize
+  in Literature laureate. His highly symbolic and ironic epic novels and novellas
+  are noted for their insight into the psychology of the artist and the intellectual.
+  His analysis and critique of the European and German soul used modernized versions
+  of German and Biblical stories, as well as the ideas of Johann Wolfgang von Goethe,
+  Friedrich Nietzsche, and Arthur Schopenhauer.
 ---
 
 With _The Magic Mountain_, [Thomas Mann](https://en.wikipedia.org/wiki/Thomas_Mann) rose to the front ranks of the great novelists. He won the Nobel Prize in Literature in 1929. 

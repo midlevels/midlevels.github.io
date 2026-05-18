@@ -3,10 +3,17 @@ title: Numero Zero
 date: 2015-12-24
 writer: Umberto Eco
 tags:
-  - fiction
-  - italian
-  - reading
-excerpt:  a satirical work that explores themes of media manipulation, conspiracy theories, and the blurred line between truth and fiction.
+- fiction
+- italian
+- reading
+excerpt: a satirical work that explores themes of media manipulation, conspiracy theories,
+  and the blurred line between truth and fiction.
+bio: Umberto Eco (5 January 1932 – 19 February 2016) was an Italian medievalist, philosopher,
+  semiotician, novelist, cultural critic, and political and social commentator. In
+  English, he is best known for his popular 1980 novel The Name of the Rose, a historical
+  mystery combining semiotics in fiction with biblical analysis, medieval studies
+  and literary theory, as well as Foucault's Pendulum, his 1988 novel which touches
+  on similar themes.
 ---
 
 _Numero Zero_ is a novel written by Umberto Eco and published in 2015. It is a satirical work that explores themes of media manipulation, conspiracy theories, and the blurred line between truth and fiction.

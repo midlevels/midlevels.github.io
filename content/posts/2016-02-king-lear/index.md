@@ -1,17 +1,19 @@
 ---
 title: King Lear
-date: 2016-02-23T00:00:00.000Z
+date: 2016-02-23 00:00:00+00:00
 og_image: og_image.jpg
 writer: William Shakespeare
 tags:
-  - drama
-  - hkbc
-  - reading
-  - british
-excerpt: >-
-  …an aging King Lear who decides to divide his kingdom among his three
-  daughters. But the consequences of this decision lead to a series of tragic
-  events, etc.
+- drama
+- hkbc
+- reading
+- british
+excerpt: …an aging King Lear who decides to divide his kingdom among his three daughters.
+  But the consequences of this decision lead to a series of tragic events, etc.
+bio: William Shakespeare (baptised 26 April 1564 – 23 April 1616) was an English playwright,
+  poet and actor. He is widely regarded as the greatest writer in the English language
+  and the world's pre-eminent dramatist. He is often called England's national poet
+  and the "Bard of Avon" (or simply "the Bard").
 ---
 
 _King Lear_ is a tragic play by William Shakespeare, believed to have been written between 1603 and 1606. The play tells the story of an aging King Lear who decides to divide his kingdom among his three daughters. But the consequences of this decision lead to a series of tragic events.

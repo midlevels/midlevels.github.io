@@ -3,10 +3,16 @@ title: Elizabeth Costello
 date: 2009-05-05
 writer: J.M. Coetzee
 tags:
-  - fiction
-  - reading
-  - south-african
+- fiction
+- reading
+- south-african
 excerpt: Elizabeth Costello, a fighter for animal rights.
+bio: John Maxwell Coetzee (born 9 February 1940) is a South African and Australian
+  novelist, essayist, linguist, and translator. The recipient of the 2003 Nobel Prize
+  in Literature, Coetzee is one of the most critically acclaimed and decorated authors
+  in the English language. He has won the Booker Prize (twice), the CNA Literary Award
+  (thrice), the Jerusalem Prize, the Prix Femina étranger, and The Irish Times International
+  Fiction Prize, and holds a number of other awards and honorary doctorates.
 ---
 
 J.M. Coetzee published _Elizabeth Costello_ in 2003. The story revolves around the fictional character of Elizabeth Costello, a renowned and aging Australian writer who travels the world giving lectures and engaging in philosophical debates.

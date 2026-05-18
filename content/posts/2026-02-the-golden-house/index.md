@@ -1,18 +1,23 @@
 ---
 title: The Golden House
-date: 2026-02-14T00:00:00.000Z
+date: 2026-02-14 00:00:00+00:00
 writer: Salman Rushdie
-excerpt: >-
-  In the humid, over-ripened air of a post-Obama Manhattan, where the sunlight
-  hits the brownstones of Greenwich Village with a cloying, amber insistence, we
-  find the "Gardens"—a private enclave of old-world quietude suddenly invaded by
-  the operatic.
+excerpt: In the humid, over-ripened air of a post-Obama Manhattan, where the sunlight
+  hits the brownstones of Greenwich Village with a cloying, amber insistence, we find
+  the "Gardens"—a private enclave of old-world quietude suddenly invaded by the operatic.
 tags:
-  - british
-  - fiction
-  - hkbc
-  - reading
+- british
+- fiction
+- hkbc
+- reading
 og_image: og.png
+bio: Sir Ahmed Salman Rushdie (born 19 June 1947) is an Indian-born British and American
+  novelist. His work often combines magical realism with historical fiction and primarily
+  deals with connections, disruptions, and migrations between Eastern and Western
+  civilizations, typically set on the Indian subcontinent. Rushdie's second novel,
+  Midnight's Children (1981), won the Booker Prize in 1981 and was deemed to be "the
+  best novel of all winners" on two occasions that marked the 25th and the 40th anniversary
+  of the prize.
 ---
 
 In the humid, over-ripened air of a post-Obama Manhattan, where the sunlight hits the brownstones of Greenwich Village with a cloying, amber insistence, we find the "Gardens"—a private enclave of old-world quietude suddenly invaded by the operatic. Nero Golden, a man of heavy, sepia-toned secrets and a girth that suggests a kingdom lost or perhaps merely packed into high-end luggage, arrives with his three sons like refugees from a myth that has lost its footing. They have shed their Indian surnames for the Roman weight of "Golden," an American reinvention that smells faintly of mothballs and gunpowder.

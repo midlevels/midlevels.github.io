@@ -1,15 +1,20 @@
 ---
 title: To Have and Have Not
-date: 2022-12-10T00:00:00.000Z
+date: 2022-12-10 00:00:00+00:00
 writer: Ernest Hemingway
-excerpt: >-
-  Hemingway's _To Have and Have Not_ is a commentary on the time of The Great
+excerpt: Hemingway's _To Have and Have Not_ is a commentary on the time of The Great
   Depression told from multiple viewpoints.
 tags:
-  - american
-  - fiction
-  - hkbc
-  - reading
+- american
+- fiction
+- hkbc
+- reading
+bio: Ernest Miller Hemingway (July 21, 1899 – July 2, 1961) was an American novelist,
+  short-story writer, and journalist. Known for an economical, understated style that
+  influenced later 20th-century writers, he has been romanticized for his adventurous
+  lifestyle and outspoken, blunt public image. Some of his seven novels, six short-story
+  collections and two non-fiction works have become classics of American literature,
+  and he was awarded the 1954 Nobel Prize in Literature.
 ---
 
 Hemingway's _To Have and Have Not_ is a commentary on the time of The Great Depression told from multiple viewpoints.

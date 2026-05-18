@@ -1,15 +1,20 @@
 ---
 title: Blood Meridian
-date: 2012-12-11T00:00:00.000Z
+date: 2012-12-11 00:00:00+00:00
 writer: Cormac McCarthy
 tags:
-  - american
-  - fiction
-  - hkbc
-  - reading
-excerpt: >-
-  Set in the mid-19th century, the story follows a runaway known as "the Kid"
+- american
+- fiction
+- hkbc
+- reading
+excerpt: Set in the mid-19th century, the story follows a runaway known as "the Kid"
   who joins a band of ruthless scalp hunters.
+bio: Cormac McCarthy (born Charles Joseph McCarthy Jr.; July 20, 1933 – June 13, 2023)
+  was an American author who wrote twelve novels, two plays, five screenplays, and
+  three short stories, spanning the Western, post-apocalyptic, and Southern Gothic
+  genres. His works often include graphic depictions of violence, and his writing
+  style is characterized by a sparse use of punctuation and attribution. He is widely
+  regarded as one of the greatest American novelists.
 ---
 
 Cormac McCarthy published _Blood Meridian_ in 1985. Set in the mid-19th century, the story follows a runaway known as "the Kid" who joins a band of ruthless scalp hunters.

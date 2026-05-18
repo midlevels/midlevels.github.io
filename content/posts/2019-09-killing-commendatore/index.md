@@ -3,10 +3,20 @@ title: Killing Commendatore
 date: 2019-09-22
 writer: Haruki Murakami
 tags:
-  - japanese
-  - fiction
-  - reading
-excerpt: a complex and introspective novel that combines elements of magical realism, metaphysics, and psychological exploration…
+- japanese
+- fiction
+- reading
+excerpt: a complex and introspective novel that combines elements of magical realism,
+  metaphysics, and psychological exploration…
+bio: Haruki Murakami (村上 春樹, Murakami Haruki; born January 12, 1949) is a Japanese
+  writer. His novels, essays, and short stories have been best-sellers in Japan and
+  internationally, with his work translated into 50 languages, and having sold millions
+  of copies outside Japan. He has received numerous awards for his work, including
+  the Gunzo Prize for New Writers, the World Fantasy Award, the Tanizaki Prize, Yomiuri
+  Prize for Literature, the Frank O'Connor International Short Story Award, the Noma
+  Literary Prize, the Franz Kafka Prize, the Kiriyama Prize for Fiction, the Goodreads
+  Choice Awards for Best Fiction, the Jerusalem Prize, and the Princess of Asturias
+  Awards.
 ---
 
 _Killing Commendatore_ is a complex and introspective novel that combines elements of magical realism, metaphysics, and psychological exploration. Murakami creates a captivating and thought-provoking narrative that explores the depths of the human experience.

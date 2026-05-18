@@ -1,16 +1,18 @@
 ---
 title: Effi Briest
-date: 2023-11-10T00:00:00.000Z
+date: 2023-11-10 00:00:00+00:00
 writer: Theodore Fontane
-excerpt: >-
-  Set in 19th-century Germany, the story follows the life of Effi Briest, a
-  young woman who enters into a socially advantageous but ultimately troubled
-  marriage.
+excerpt: Set in 19th-century Germany, the story follows the life of Effi Briest, a
+  young woman who enters into a socially advantageous but ultimately troubled marriage.
 tags:
-  - fiction
-  - german
-  - hkbc
-  - reading
+- fiction
+- german
+- hkbc
+- reading
+bio: Theodor Fontane (30 December 1819 – 20 September 1898) was a German novelist
+  and poet, regarded by many as the most important 19th-century German-language realist
+  author. He published the first of his novels, for which he is best known today,
+  only at age 58 after a career as a journalist.
 ---
 
  _Effi Briest_ is a novel written by Theodor Fontane and published in 1895. Set in 19th-century Germany, the story follows the life of Effi Briest, a young woman who enters into a socially advantageous but ultimately troubled marriage.

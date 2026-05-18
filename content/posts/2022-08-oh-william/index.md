@@ -1,12 +1,18 @@
 ---
-title: 'Oh, William!'
-date: 2022-08-16T00:00:00.000Z
+title: Oh, William!
+date: 2022-08-16 00:00:00+00:00
 writer: Elizabeth Strout
-excerpt: "On every page of this novel we learn more about the quiet forces that hold us together.\_William uncovers a hitherto unknown relation…"
+excerpt: On every page of this novel we learn more about the quiet forces that hold
+  us together. William uncovers a hitherto unknown relation…
 tags:
-  - fiction
-  - american
-  - reading
+- fiction
+- american
+- reading
+bio: Elizabeth Strout (born January 6, 1956) is an American novelist and author. She
+  is widely known for her works in literary fiction and her descriptive characterization.
+  She was born and raised in Portland, Maine, and her experiences in her youth served
+  as inspiration for her novels—the fictional "Shirley Falls, Maine" is the setting
+  of four of her ten novels.
 ---
 
 In _Oh, William!_ Lucy Barton is a writer, but her ex-husband, William, remains a hard man to read. _William_, she confesses, _has always been a mystery to me_. Another mystery is why the two have remained connected after all these years. They just are. 

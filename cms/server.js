@@ -100,6 +100,7 @@ const QUOTATION_FIELDS = [
 ];
 
 const REMOVED_KEYS = ['linky', 'via'];
+// Note: 'bio' is NOT in KNOWN_KEYS so it will be treated as a custom field and preserved
 const KNOWN_KEYS = [...FIELDS.map(f => f.key), 'cover', ...REMOVED_KEYS];
 const SHARE_KNOWN_KEYS = [...SHARE_FIELDS.map(f => f.key), 'tags', 'post-slug'];
 const QUOTATION_KNOWN_KEYS = [...QUOTATION_FIELDS.map(f => f.key), 'tags', 'post-slug'];
@@ -398,6 +399,12 @@ function parseBody(body, fields = FIELDS) {
       const v = body[key]?.trim();
       if (v) data[key] = v;
     }
+  }
+
+  // Preserve legacy 'bio' field if it exists and wasn't submitted (backward compatibility)
+  // This ensures we don't accidentally delete bio fields from older posts
+  if (body.bio?.trim()) {
+    data.bio = body.bio.trim();
   }
 
   // Custom (non-standard) fields
