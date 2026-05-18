@@ -5,10 +5,12 @@ writer: James Joyce
 tags:
   - reading
   - irish
-  - short-stories
-excerpt: "Multi-levels of meaning and potential interpretation exist in this, one of Joyce's shortest stories."
+  - short stories
+excerpt: Multi-levels of meaning and potential interpretation exist in this, one of Joyce's shortest stories.
 ---
 
+  
+	
 "Clay" is one of the short stories found in Joyce's collection *The Dubliners*. In "Clay" Joyce captures multiple levels of class and religious stratification along with alcoholism and hidden cruelties enmeshed in the culture in a handful of pages with incredible economy.
 
 Our  protagonist, Maria, a servant working at Dublin by Lamplight Laundry, The laundry work reminded me of [Small Things Like These](/posts/2023-01-small-things-like-these), but with Protestants running the business. 
@@ -22,3 +24,4 @@ At the party some young children make fun of Maria when playing a typical game w
 To recover some of Maria's earlier happy state, Joe asks her to sing a song. It's a well known song, but instead of singing both verses, she only sings one. The verse she leaves out is about having a suitor and finding love. This is Maria sending a thank you back to Joe and it is her epiphany and acceptance of her family at the Laundry, where she is surrounded by kindness.
 
 The song also manages to dissolve the enmity between Joe and Alphy. Or, at the very least momentarily distract him from it (Joe, whose drinking troubles have already been mentioned, ends up calmly asking his wife for the corkscrew in the last sentence).
+

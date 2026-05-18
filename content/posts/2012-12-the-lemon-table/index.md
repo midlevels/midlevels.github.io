@@ -1,14 +1,16 @@
 ---
 title: The Lemon Table
-date: "2012-12-20T00:00:00.000Z"
+date: 2012-12-20T00:00:00.000Z
 writer: Julian Barnes
 tags:
   - british
-  - short-stories
+  - short stories
   - fiction
   - hkbc
   - reading
-excerpt: ">-"
+excerpt: >-
+  The book explores themes of aging, mortality, and the complexities of human
+  relationships through a series of interconnected narratives.
 ---
 
 _The Lemon Table_ is a collection of short stories written by Julian Barnes and published in 2004. The book explores themes of aging, mortality, and the complexities of human relationships through a series of interconnected narratives.

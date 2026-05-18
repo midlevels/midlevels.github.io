@@ -1,17 +1,24 @@
 ---
 title: The Dead
-date: "2017-01-09T00:00:00.000Z"
+date: 2017-01-09T00:00:00.000Z
 writer: James Joyce
-bio: ">-"
-excerpt: "Final story in Joyce''s collection of short stories, The Dubliners."
+bio: >-
+  James Augustine Aloysius Joyce (born James Augusta Joyce; 2 February 1882 – 13
+  January 1941) was an Irish novelist, poet, and literary critic. He contributed
+  to the modernist movement and is regarded among the most influential and
+  important writers of the 20th century. Joyce's novel Ulysses (1922) is a
+  landmark in which the episodes of Homer's Odyssey are paralleled in a variety
+  of literary styles, particularly stream of consciousness. Other well-known
+  works are the short-story collection Dubliners (1914) and the novels A
+  Portrait of the Artist as a Young Man (1916) and Finnegans Wake (1939).
+excerpt: 'Final story in Joyce''s collection of short stories, The Dubliners.'
 tags:
   - irish
   - fiction
-  - short-stories
+  - short stories
   - hkbc
   - reading
 ---
-
 {% sizing "the-dead-683x1024-1-xl.webp", "60%", "The Dead" %}
 
 "The Dead" is a short story written by James Joyce in 1914 as the final story in his collection *Dubliners.* It is widely regarded as one of the greatest short stories in the English language. Set in early 20th-century Dublin during a Christmas party, the story explores themes of mortality, memory, and the complexities of human relationships.

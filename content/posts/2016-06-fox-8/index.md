@@ -3,11 +3,11 @@ title: Fox 8
 date: 2016-06-22
 writer: George Saunders
 tags:
-  - short-stories
+  - short stories
   - american
   - fiction
   - reading
-excerpt: "The story of Fox8, a clever and curious fox living in a suburban landscape impacted by human development."
+excerpt: The story of Fox8, a clever and curious fox living in a suburban landscape impacted by human development.
 ---
 
 _Fox 8_ is a novella written by George Saunders and published in 2013. It tells the story of Fox8, a clever and curious fox living in a suburban landscape impacted by human development. The novella is narrated from Fox 8's perspective. His unique voice and broken English add a distinct charm to the story.

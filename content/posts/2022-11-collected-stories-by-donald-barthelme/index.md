@@ -1,12 +1,24 @@
 ---
 title: Collected Stories by Donald Barthelme
-date: "2022-11-01T00:00:00.000Z"
+date: 2022-11-01T00:00:00.000Z
 writer: Donald Barthelme
-bio: ">-"
-excerpt: ">-"
+bio: >-
+  Donald Barthelme Jr. (April 7, 1931 – July 23, 1989) was an American short
+  story writer and novelist known for his playful, postmodernist style of short
+  fiction. Barthelme also worked as a newspaper reporter for the Houston Post,
+  was managing editor of Location magazine, director of the Contemporary Arts
+  Museum in Houston (1961–1962), co-founder of Fiction (with Mark Mirsky and the
+  assistance of Max and Marianne Frisch), and a professor at various
+  universities. He also was one of the original founders of the University of
+  Houston Creative Writing Program.
+excerpt: >-
+  His scrambled visions of history yield unexpected insights. And his genius for
+  dialogue, parody, and collage, was for him a guiding light. Delight in his
+  frequently subversive ideas, the pleasures of a consummate stylist whose
+  sentences are worth marveling at and savoring like a well-marbled ribeye.
 tags:
   - american
-  - short-stories
+  - short stories
   - fiction
   - hkbc
   - reading

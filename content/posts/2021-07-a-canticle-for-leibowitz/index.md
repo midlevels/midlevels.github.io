@@ -1,11 +1,15 @@
 ---
 title: A Canticle for Leibowitz
-date: "2021-07-10T00:00:00.000Z"
-writer: Walter M. Miller Jr.
-bio: ">-"
-excerpt: "A\\_post-apocalyptic\\_science fiction\\_novel by American writer\\_Walter M. Miller Jr., first published in 1959."
+date: 2021-07-10T00:00:00.000Z
+writer: 'Walter M. Miller Jr.'
+bio: >-
+  Walter Michael Miller Jr. (January 23, 1923 – January 9, 1996) was an American
+  science fiction writer. He wrote short stories that became a celebrated fix-up
+  novel, A Canticle for Leibowitz (1959). His only novel published in his
+  lifetime, it won the 1961 Hugo Award for Best Novel.
+excerpt: "A\_post-apocalyptic\_science fiction\_novel by American writer\_Walter M. Miller Jr., first published in 1959."
 tags:
-  - science-fiction
+  - science fiction
   - fiction
   - american
   - hkbc

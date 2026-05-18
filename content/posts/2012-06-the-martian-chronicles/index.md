@@ -1,12 +1,18 @@
 ---
 title: The Martian Chronicles
-date: "2012-06-23T00:00:00.000Z"
+date: 2012-06-23T00:00:00.000Z
 writer: Ray Bradbury
-bio: ">-"
-excerpt: ">-"
+bio: >-
+  Ray Douglas Bradbury (August 22, 1920 – June 5, 2012) was an American author
+  and screenwriter. One of the most celebrated 20th-century American writers, he
+  worked in a variety of genres, including fantasy, science fiction, horror,
+  mystery, and realistic fiction.
+excerpt: >-
+  The book presents a series of loosely connected narratives that depict
+  humanity's colonization and exploration of Mars.
 tags:
-  - science-fiction
-  - short-stories
+  - science fiction
+  - short stories
   - hkbc
   - reading
   - american

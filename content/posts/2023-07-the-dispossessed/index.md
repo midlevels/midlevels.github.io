@@ -1,10 +1,10 @@
 ---
 title: The Dispossessed
-date: "2023-07-31T00:00:00.000Z"
+date: 2023-07-31T00:00:00.000Z
 writer: Ursula K. Le Guin
 excerpt: The Dispossessed is about a planet and its moon and the clashing cultures…
 tags:
-  - science-fiction
+  - science fiction
   - fiction
   - american
   - reading
