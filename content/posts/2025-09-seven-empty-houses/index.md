@@ -16,7 +16,7 @@ excerpt: >-
 tags:
   - reading
   - fiction
-  - short stories
+  - short-stories
   - argentinian
 og_image: og_image.jpg
 ---

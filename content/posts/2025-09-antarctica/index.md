@@ -11,7 +11,7 @@ excerpt: Frosty short stories by the author of These Small Things.
 tags:
   - reading
   - fiction
-  - short stories
+  - short-stories
   - irish
 ---
 

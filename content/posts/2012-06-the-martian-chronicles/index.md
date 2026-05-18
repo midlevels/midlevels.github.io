@@ -12,7 +12,7 @@ excerpt: >-
   humanity's colonization and exploration of Mars.
 tags:
   - science fiction
-  - short stories
+  - short-stories
   - hkbc
   - reading
   - american

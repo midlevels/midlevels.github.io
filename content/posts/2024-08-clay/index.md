@@ -5,7 +5,7 @@ writer: James Joyce
 tags:
   - reading
   - irish
-  - short stories
+  - short-stories
 excerpt: Multi-levels of meaning and potential interpretation exist in this, one of Joyce's shortest stories.
 ---
 

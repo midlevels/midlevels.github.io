@@ -3,7 +3,7 @@ title: Liberation Day
 date: 2023-04-17
 writer: George Saunders
 tags:
-  - short stories
+  - short-stories
   - american
   - fiction
   - reading

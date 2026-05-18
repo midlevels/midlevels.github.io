@@ -18,7 +18,7 @@ excerpt: >-
 tags:
   - hkbc
   - reading
-  - short stories
+  - short-stories
   - czech
   - fiction
 ---

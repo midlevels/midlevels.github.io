@@ -3,7 +3,7 @@ title: Fox 8
 date: 2016-06-22
 writer: George Saunders
 tags:
-  - short stories
+  - short-stories
   - american
   - fiction
   - reading

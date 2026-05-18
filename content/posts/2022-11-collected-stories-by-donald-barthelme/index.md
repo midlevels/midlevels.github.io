@@ -18,7 +18,7 @@ excerpt: >-
   sentences are worth marveling at and savoring like a well-marbled ribeye.
 tags:
   - american
-  - short stories
+  - short-stories
   - fiction
   - hkbc
   - reading

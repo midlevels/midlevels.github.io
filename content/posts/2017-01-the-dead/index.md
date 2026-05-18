@@ -15,7 +15,7 @@ excerpt: 'Final story in Joyce''s collection of short stories, The Dubliners.'
 tags:
   - irish
   - fiction
-  - short stories
+  - short-stories
   - hkbc
   - reading
 ---

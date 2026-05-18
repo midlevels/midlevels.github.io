@@ -4,7 +4,7 @@ date: 2021-03-09
 og_image: og_image.jpg
 writer: Roberto Bolaño
 tags:
-  - short stories
+  - short-stories
   - fiction
   - chilean
   - reading

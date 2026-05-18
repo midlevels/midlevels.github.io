@@ -5,7 +5,7 @@ writer: George Saunders
 tags:
   - hkbc
   - reading
-  - short stories
+  - short-stories
   - american
 excerpt: >-
   My favorite collection of Saunders' short stories until Tenth of December came

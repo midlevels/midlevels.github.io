@@ -14,7 +14,7 @@ excerpt: >-
   The story about the piano teacher has stayed and will stay with me for a
   while…
 tags:
-  - short stories
+  - short-stories
   - fiction
   - hkbc
   - reading

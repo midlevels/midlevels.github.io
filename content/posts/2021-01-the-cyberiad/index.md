@@ -16,7 +16,7 @@ excerpt: >-
   engineers known as “constructors,” who have created marvels for kingdoms.
 tags:
   - science fiction
-  - short stories
+  - short-stories
   - fiction
   - polish
   - hkbc

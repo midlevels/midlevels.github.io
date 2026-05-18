@@ -19,7 +19,7 @@ excerpt: >-
   suburban NY community.
 tags:
   - american
-  - short stories
+  - short-stories
   - hkbc
   - reading
   - fiction
