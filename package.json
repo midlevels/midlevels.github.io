@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build:all": "npx @11ty/eleventy && npm run build:index",
+    "build:index": "npx -y pagefind --site _site",
     "start": "npx @11ty/eleventy --serve --quiet",
     "debug": "cross-env DEBUG=Eleventy* npx @11ty/eleventy",
     "debugstart": "cross-env DEBUG=Eleventy* npx @11ty/eleventy --serve --quiet",
