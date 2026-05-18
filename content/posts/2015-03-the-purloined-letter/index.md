@@ -1,24 +1,13 @@
 ---
 title: The Purloined Letter
-date: 2015-03-24T00:00:00.000Z
+date: "2015-03-24T00:00:00.000Z"
 writer: Edgar Allen Poe
-bio: >-
-  Edgar Allan Poe (January 19, 1809 – October 7, 1849) was an American writer,
-  poet, editor, and literary critic who is best known for his poetry and short
-  stories, particularly his tales involving mystery and the macabre. He is
-  widely regarded as one of the central figures of Romanticism and Gothic
-  fiction in the United States and of early American literature. Poe was one of
-  the country's first successful practitioners of the short story, and is
-  generally considered to be one of the pioneers of the detective fiction genre.
-  In addition, he is credited with contributing significantly to the emergence
-  of science fiction ("The Unparalleled Adventures of One Hans Pfaal"). He is
-  the first well-known American writer to earn a living exclusively through
-  writing, which resulted in a financially difficult life and career.
-excerpt: 'The Purloined Letter begins with Dupin''s friend, the narrator, visiting him…'
+bio: ">-"
+excerpt: "The Purloined Letter begins with Dupin''s friend, the narrator, visiting him…"
 tags:
   - american
   - fiction
-  - short stories
+  - short-stories
   - hkbc
   - reading
 ---
