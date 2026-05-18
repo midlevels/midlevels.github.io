@@ -16,4 +16,4 @@ Reading through the stories in *Museums and Women*, I think Updike may be a bett
 
 The other pieces in the collection are also a delight to revisit after what must be three decades. 
 
-I am also a fan of the many reviews Updike wrote for *The New Yorker*, which were a guide to discovering new writers during his seemingly lifetime "residency" with Harold Ross's magazine. Updike's collected essays and reviews can be found collected in two volumes, *Hugging the Shore* and Odd Jobs.
+I am also a fan of the many reviews Updike wrote for *The New Yorker*, which were a guide to discovering new writers during his seemingly lifetime "residency" with Harold Ross's magazine. Updike's collected essays and reviews can be found collected in two volumes, *Hugging the Shore* and *Odd Jobs.*
