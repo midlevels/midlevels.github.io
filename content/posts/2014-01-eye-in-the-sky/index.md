@@ -5,7 +5,7 @@ writer: Philip K. Dick
 tags:
   - american
   - fiction
-  - science fiction
+  - science-fiction
   - reading
 excerpt: The story follows a group of individuals who find themselves trapped in a bizarre and ever-shifting alternate reality…
 ---
