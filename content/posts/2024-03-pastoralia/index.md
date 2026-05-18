@@ -1,15 +1,18 @@
 ---
 title: Pastoralia
-date: 2024-03-19T00:00:00.000Z
+date: 2024-03-19 00:00:00+00:00
 writer: George Saunders
 tags:
-  - hkbc
-  - reading
-  - short-stories
-  - american
-excerpt: >-
-  My favorite collection of Saunders' short stories until Tenth of December came
-  out.
+- hkbc
+- reading
+- short-stories
+- american
+excerpt: My favorite collection of Saunders' short stories until Tenth of December
+  came out.
+bio: 'George Saunders (born December 2, 1958) is an American writer. He is best known
+  for his short stories and his novel Lincoln in the Bardo (2017), which won the Booker
+  Prize. Saunders''s short stories have been published as several collections, including
+  CivilWarLand in Bad Decline (1996) and Tenth of December: Stories (2013).'
 ---
 
 George Saunders published _Pastoralia_ in 2000. The collection consists of six stories, each exploring themes of consumerism, capitalism, and the complexities of human relationships.

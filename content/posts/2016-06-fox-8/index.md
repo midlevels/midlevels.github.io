@@ -3,11 +3,16 @@ title: Fox 8
 date: 2016-06-22
 writer: George Saunders
 tags:
-  - short-stories
-  - american
-  - fiction
-  - reading
-excerpt: The story of Fox8, a clever and curious fox living in a suburban landscape impacted by human development.
+- short-stories
+- american
+- fiction
+- reading
+excerpt: The story of Fox8, a clever and curious fox living in a suburban landscape
+  impacted by human development.
+bio: 'George Saunders (born December 2, 1958) is an American writer. He is best known
+  for his short stories and his novel Lincoln in the Bardo (2017), which won the Booker
+  Prize. Saunders''s short stories have been published as several collections, including
+  CivilWarLand in Bad Decline (1996) and Tenth of December: Stories (2013).'
 ---
 
 _Fox 8_ is a novella written by George Saunders and published in 2013. It tells the story of Fox8, a clever and curious fox living in a suburban landscape impacted by human development. The novella is narrated from Fox 8's perspective. His unique voice and broken English add a distinct charm to the story.

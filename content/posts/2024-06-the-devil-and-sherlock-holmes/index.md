@@ -2,12 +2,14 @@
 title: The Devil and Sherlock Holmes
 date: 2024-06-24
 tags:
-  - non-fiction
-  - reading
-  - american
-  - essays
+- non-fiction
+- reading
+- american
+- essays
 excerpt: Essay collection by the author of Killers of the Flower Moon.
 writer: David Grann
+bio: David Elliot Grann (born March 10, 1967) is an American journalist, a staff writer
+  for The New Yorker, and author.
 ---
 
 _The Devil & Sherlock Holmes: Tales of Murder, Madness & Obsession_ is a collection of essays by David Grann, who known for writing _Killers of the Flower Moon_. They are all true tales (some solved, others less so), and the featured essay is my favorite, as I've been a fan of the great detective from a young age. Watched all the PBS episodes with my family and when they were only part way through, borrowed my father's collection of the _Complete Tales of Sherlock Holmes_ (or something like that title) and ploughed through that in a wee, or two nearly non-stop one summer.

@@ -3,10 +3,16 @@ title: Lucy By the Sea
 date: 2023-05-18
 writer: Elizabeth Strout
 tags:
-  - american
-  - fiction
-  - reading
-excerpt: The novel begins with William Barton visiting his ex-wife in NYC as the COVID-19 epidemic begins.
+- american
+- fiction
+- reading
+excerpt: The novel begins with William Barton visiting his ex-wife in NYC as the COVID-19
+  epidemic begins.
+bio: Elizabeth Strout (born January 6, 1956) is an American novelist and author. She
+  is widely known for her works in literary fiction and her descriptive characterization.
+  She was born and raised in Portland, Maine, and her experiences in her youth served
+  as inspiration for her novels—the fictional "Shirley Falls, Maine" is the setting
+  of four of her ten novels.
 ---
 
 Elizabeth Strout's novel begins with William Barton visiting his ex-wife in NYC as the COVID-19 epidemic begins. He insists on moving her from her comfortable Manhattan flat to a coastal Maine home to wait things out.

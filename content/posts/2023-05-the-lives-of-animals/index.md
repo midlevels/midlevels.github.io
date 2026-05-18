@@ -1,12 +1,18 @@
 ---
 title: The Lives of Animals
-date: 2023-05-07T00:00:00.000Z
+date: 2023-05-07 00:00:00+00:00
 writer: J.M. Coetzee
 excerpt: A work tha explores the moral and ethical dimensions of animal suffering.
 tags:
-  - fiction
-  - south-african
-  - reading
+- fiction
+- south-african
+- reading
+bio: John Maxwell Coetzee (born 9 February 1940) is a South African and Australian
+  novelist, essayist, linguist, and translator. The recipient of the 2003 Nobel Prize
+  in Literature, Coetzee is one of the most critically acclaimed and decorated authors
+  in the English language. He has won the Booker Prize (twice), the CNA Literary Award
+  (thrice), the Jerusalem Prize, the Prix Femina étranger, and The Irish Times International
+  Fiction Prize, and holds a number of other awards and honorary doctorates.
 ---
 
 In _The Lives of Animals_, the idea of cruelty to animals consumes novelist Elizabeth Costello. She can no longer look another person in the eye. Humans, especially meat-eating ones, seem to her to be conspirators in a crime of stupefying magnitude. And it's taking place on farms and in slaughterhouses, factories, and laboratories across the world.

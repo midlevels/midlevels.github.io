@@ -3,12 +3,20 @@ title: Josephine the Singer
 date: 2025-01-14
 writer: Franz Kafka
 tags:
-  - fiction
-  - short-stories
-  - hkbc
-  - reading
-excerpt: Narrated by fellow mouse, who reflects on Josephine's (a mouse) significance within their society. 
-
+- fiction
+- short-stories
+- hkbc
+- reading
+excerpt: Narrated by fellow mouse, who reflects on Josephine's (a mouse) significance
+  within their society.
+bio: Franz Kafka (3 July 1883 – 3 June 1924) was a German-language Jewish Czech writer
+  and novelist born in Prague, in the Austro-Hungarian Empire. Widely regarded as
+  a major figure of 20th-century literature, his works fuse elements of realism and
+  the fantastique, and typically feature isolated protagonists facing bizarre or surreal
+  predicaments and incomprehensible socio-bureaucratic powers. The term Kafkaesque
+  has entered the lexicon to describe situations like those depicted in his writings.
+  His best-known works include the novella The Metamorphosis (1915) and the novels
+  The Trial (1924) and The Castle (1926).
 ---
 
 "Josephine the Singer, or the Mouse Folk" is a poignant short story by Franz Kafka that centers on Josephine, a mouse celebrated for her singing talent. Within the community of the Mouse Folk, her performances are seen as a source of joy and unity, yet they also reveal deeper themes of identity, art, and existential struggle.

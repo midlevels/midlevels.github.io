@@ -1,15 +1,29 @@
 ---
 title: Love is Blind
-date: 2019-02-01T00:00:00.000Z
+date: 2019-02-01 00:00:00+00:00
 writer: William Boyd
-excerpt: >-
-  William Boyd's Love is Blind follows the life of Brodie Moncur, a young
-  Scottish piano tuner with a remarkable talent for his craft.
+excerpt: William Boyd's Love is Blind follows the life of Brodie Moncur, a young Scottish
+  piano tuner with a remarkable talent for his craft.
 tags:
-  - fiction
-  - british
-  - scottish
-  - reading
+- fiction
+- british
+- scottish
+- reading
+bio: William Andrew Murray Boyd CBE FRSL (born 7 March 1952) is a British novelist,
+  short story writer screenwriter and film director. He is best known for his novels,
+  which include A Good Man in Africa (1981), Any Human Heart (2002), and Restless
+  (2006), many of which have received critical acclaim and literary awards. Boyd has
+  also written screenplays for film and television, including Chaplin (1992), and
+  directed the World War I drama The Trench (1999). His work is characterised by its
+  narrative vitality and range, earning him numerous accolades including the Whitbread
+  First Novel Award, the James Tait Black Memorial Prize, and the Costa Book Award.
+  A number of his works are what he describes as "whole-life" novels which follow
+  a protagonist through the highs and lows of a varied and often remarkable life.
+  He regularly fuses fact with fiction and his lead characters encounter well-known
+  historical figures. He was appointed Commander of the Order of the British Empire
+  in 2005 for services to literature. John Self, writing for The Booker Prizes, described
+  Boyd’s work as “vigorous, entertaining novels” produced by an “exceptionally fertile
+  imagination,” and praised his fiction as “fully committed to his stories and characters.”
 ---
 
 William Boyd's _Love is Blind_ follows the life of Brodie Moncur, a young Scottish piano tuner with a remarkable talent for his craft. The novel explores themes of love, passion, and the complexities of human relationships.Brodie Moncur, working for an Edinburgh piano company, is sent to Paris to oversee the expansion of the company's business. There, he meets Lika Blum, a talented Russian pianist with whom he falls deeply in love. However, Lika is already involved with a famous composer named John Kilbarron, who happens to be Brodie's boss. Despite this, Brodie and Lika embark on a passionate affair, full of secrecy and stolen moments.

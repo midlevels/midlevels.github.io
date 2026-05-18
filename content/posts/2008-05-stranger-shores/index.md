@@ -2,14 +2,19 @@
 title: Stranger Shores
 date: 2008-05-05
 writer: J.M. Coetzee
-# artist: Name
 tags:
-  - south-african
-  - literary criticism
-  - non-fiction
-  - reading
-excerpt: Two time Booker Prize winner turns his gaze on those who have influenced his work.
-# og_image: (600x315)
+- south-african
+- literary criticism
+- non-fiction
+- reading
+excerpt: Two time Booker Prize winner turns his gaze on those who have influenced
+  his work.
+bio: John Maxwell Coetzee (born 9 February 1940) is a South African and Australian
+  novelist, essayist, linguist, and translator. The recipient of the 2003 Nobel Prize
+  in Literature, Coetzee is one of the most critically acclaimed and decorated authors
+  in the English language. He has won the Booker Prize (twice), the CNA Literary Award
+  (thrice), the Jerusalem Prize, the Prix Femina étranger, and The Irish Times International
+  Fiction Prize, and holds a number of other awards and honorary doctorates.
 ---
 
 Two-time Booker Prize-winner J. M. Coetzee is one of the world's greatest novelists and in Stranger Shores he turns his gaze on those who have influenced him. This thought-provoking collection gathers twenty-six of his essays on books and writing. In his opening piece, "What Is a Classic?", Coetzee asks, "What does it mean in living terms to say that the classic is what survives?" He explores the answer by way of T. S. Eliot, Johann Sebastian Bach, and Zbigniew Herbert. Coetzee goes on to discuss eighteenth- and nineteenth-century authors such as Defoe and Turgenev, the German modernists such as Rilke, Kafka, and Musil, and the giants of late-twentieth-century literature, among them Brodsky, Gordimer, Rushdie, and Lessing.

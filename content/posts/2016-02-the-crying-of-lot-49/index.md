@@ -1,16 +1,21 @@
 ---
 title: The Crying of Lot 49
-date: 2016-02-27T00:00:00.000Z
+date: 2016-02-27 00:00:00+00:00
 og_image: og_image.jpg
 writer: Thomas Pynchon
 tags:
-  - american
-  - fiction
-  - hkbc
-  - reading
-excerpt: >-
-  The story of Oedipa Maas and her investigations into a world of wild
-  conspiracies. Then a stamp auction.
+- american
+- fiction
+- hkbc
+- reading
+excerpt: The story of Oedipa Maas and her investigations into a world of wild conspiracies.
+  Then a stamp auction.
+bio: Thomas Ruggles Pynchon Jr. (born May 8, 1937) is an American novelist. He is
+  known for his dense, complex works of postmodern fiction, which are distinguished
+  by their paranoid tone, absurd humor, and references to history, art, science, and
+  popular culture. He is widely regarded as one of the greatest American novelists.
+  Pynchon is notoriously reclusive. Few photographs of him have been published, and
+  rumors about his location and identity have circulated since the 1960s.
 ---
 
 Thomas Pynchon wrote _The Crying of Lot 49_ in 1966. The story follows Oedipa Maas, a California housewife, as she becomes entangled in a complex and bewildering conspiracy.

@@ -1,13 +1,22 @@
 ---
 title: The Dispossessed
-date: 2023-07-31T00:00:00.000Z
+date: 2023-07-31 00:00:00+00:00
 writer: Ursula K. Le Guin
 excerpt: The Dispossessed is about a planet and its moon and the clashing cultures…
 tags:
-  - science fiction
-  - fiction
-  - american
-  - reading
+- science fiction
+- fiction
+- american
+- reading
+bio: Ursula Kroeber Le Guin (née Kroeber; October 21, 1929 – January 22, 2018) was
+  an American author. She is best known for her works of speculative fiction, including
+  science fiction works set in her Hainish universe, and the Earthsea fantasy series.
+  Her work was first published in 1959, and her literary career spanned nearly sixty
+  years, producing more than twenty novels and more than a hundred short stories,
+  in addition to poetry, literary criticism, translations, and children's books. Frequently
+  described as an author of science fiction, Le Guin has also been called a "major
+  voice in American Letters". Le Guin said that she would prefer to be known as an
+  "American novelist".
 ---
 
 _The Dispossessed_ is about a planet and its moon and the clashing cultures of the two. Anarres – a bleak moon isolated from other worlds, happily enjoying a peaceful but poor anarchic system. Urras —a civilization of warring nations, but immense wealth and resources. Shevek of Annares is a brilliant physicist with a determination to reunite the two planets. He will seek answers, question the unquestionable, and attempt to tear down the walls of hatred that have kept them apart. Will his plan to share his invention make him welcomed by Urras but hated by his people?

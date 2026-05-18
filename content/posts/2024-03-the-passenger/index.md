@@ -4,10 +4,17 @@ date: 2024-03-09
 og_image: og_image.jpg
 writer: Cormac McCarthy
 tags:
-  - american
-  - fiction
-  - reading
-excerpt: Really well done multiple personality disorder character. Also a side mystery plot.
+- american
+- fiction
+- reading
+excerpt: Really well done multiple personality disorder character. Also a side mystery
+  plot.
+bio: Cormac McCarthy (born Charles Joseph McCarthy Jr.; July 20, 1933 – June 13, 2023)
+  was an American author who wrote twelve novels, two plays, five screenplays, and
+  three short stories, spanning the Western, post-apocalyptic, and Southern Gothic
+  genres. His works often include graphic depictions of violence, and his writing
+  style is characterized by a sparse use of punctuation and attribution. He is widely
+  regarded as one of the greatest American novelists.
 ---
 
 _The Passenger_ by Cormac McCarthy starts out with a mysterious private jet crash. The novel's protagonist, Bobby Western, leads a salvage dive to it that turns up no survivors. The salvage team had to use a torch to get into the jet and things are oddly missing: the black box and the captain's bag. How were they removed?

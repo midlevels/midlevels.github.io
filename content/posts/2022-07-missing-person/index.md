@@ -1,14 +1,16 @@
 ---
 title: Missing Person
-date: 2022-07-31T00:00:00.000Z
+date: 2022-07-31 00:00:00+00:00
 writer: Patrick Modiano
-excerpt: >-
-  Guy Roland is an amnesiac detective who has lost his memory ten years before
+excerpt: Guy Roland is an amnesiac detective who has lost his memory ten years before
   the beginning of the story, which opens in 1965.
 tags:
-  - italian
-  - fiction
-  - reading
+- italian
+- fiction
+- reading
+bio: Jean Patrick Modiano (born 30 July 1945), generally known as Patrick Modiano,
+  is a French novelist and recipient of the 2014 Nobel Prize in Literature. He is
+  a noted writer of autofiction, the blend of autobiography and historical fiction.
 ---
 
 In Modiano's _Missing Person_, Guy Roland is an amnesiac detective who has lost his memory ten years before the beginning of the story, which opens in 1965. His employer retires and closes the detective agency. Roland embarks on a search for his own identity. I guess he didn't get vacation days.
