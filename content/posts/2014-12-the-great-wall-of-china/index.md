@@ -1,13 +1,24 @@
 ---
 title: The Great Wall of China
-date: "2014-12-16T00:00:00.000Z"
+date: 2014-12-16T00:00:00.000Z
 writer: Franz Kafka
-bio: ">-"
-excerpt: ">-"
+bio: >-
+  Franz Kafka (3 July 1883 – 3 June 1924) was a German-language Jewish Czech
+  writer and novelist born in Prague, in the Austro-Hungarian Empire. Widely
+  regarded as a major figure of 20th-century literature, his works fuse elements
+  of realism and the fantastique, and typically feature isolated protagonists
+  facing bizarre or surreal predicaments and incomprehensible socio-bureaucratic
+  powers. The term Kafkaesque has entered the lexicon to describe situations
+  like those depicted in his writings. His best-known works include the novella
+  The Metamorphosis (1915) and the novels The Trial (1924) and The Castle
+  (1926).
+excerpt: >-
+  a fictional account that explores the construction and purpose of the Great
+  Wall, employing allegory and philosophical themes.
 tags:
   - hkbc
   - reading
-  - short-stories
+  - short stories
   - czech
   - fiction
 ---

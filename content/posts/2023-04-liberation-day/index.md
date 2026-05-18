@@ -3,11 +3,11 @@ title: Liberation Day
 date: 2023-04-17
 writer: George Saunders
 tags:
-  - short-stories
+  - short stories
   - american
   - fiction
   - reading
-excerpt: "A collection of prismatic, resonant stories that encompass joy and despair, oppression and revolution…"
+excerpt: A collection of prismatic, resonant stories that encompass joy and despair, oppression and revolution…
 ---
 
 Saunders continues to challenge and surprise in his latest book of stories: _Liberation Day_. A collection of prismatic, resonant stories that encompass joy and despair, oppression and revolution, bizarre fantasy and brutal reality.

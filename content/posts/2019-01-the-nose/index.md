@@ -1,14 +1,30 @@
 ---
 title: The Nose
-date: "2019-01-29T00:00:00.000Z"
+date: 2019-01-29T00:00:00.000Z
 writer: Nikolai Gogol
-bio: ">-"
+bio: >-
+  Nikolai Vasilyevich Gogol (1 April 1809 – 4 March 1852) was a Russian
+  novelist, short-story writer, and playwright of Ukrainian origin. Gogol used
+  the grotesque in his writings, for example in his works "The Nose", "Viy",
+  "The Overcoat", and "Nevsky Prospekt". These stories, and others such as
+  "Diary of a Madman", have also been noted for their proto-surrealist
+  qualities. According to Viktor Shklovsky, Gogol used the technique of
+  defamiliarization, whereby a writer presents common things in an unfamiliar or
+  strange way so that the reader can gain new perspectives and see the world
+  differently. His early works, such as Evenings on a Farm Near Dikanka, were
+  influenced by his Ukrainian upbringing, Ukrainian culture and folklore. His
+  later writing satirised political corruption in contemporary Russia (The
+  Government Inspector, Dead Souls), although Gogol also enjoyed the patronage
+  of Tsar Nicholas I, who liked his work. The novel Taras Bulba (1835), the play
+  Marriage (1842), and the short stories "The Tale of How Ivan Ivanovich
+  Quarreled with Ivan Nikiforovich", "The Portrait", and "The Carriage" are also
+  among his best-known works.
 excerpt: follows the bizarre misadventures of Major Kovalyov and his missing nose
 tags:
   - hkbc
   - reading
   - fiction
-  - short-stories
+  - short stories
   - russian
 ---
 

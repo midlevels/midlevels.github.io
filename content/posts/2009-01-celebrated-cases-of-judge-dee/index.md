@@ -1,11 +1,16 @@
 ---
 title: Celebrated Cases of Judge Dee
-date: "2009-01-28T00:00:00.000Z"
+date: 2009-01-28T00:00:00.000Z
 writer: Robert van Gulik
-bio: ">-"
+bio: >-
+  Robert Hans van Gulik (Chinese: 髙羅佩; pinyin: Gāo Luópèi, 9 August 1910 – 24
+  September 1967) was a Dutch orientalist, diplomat, musician (of the guqin),
+  and writer, best known for the Judge Dee historical mysteries, the protagonist
+  of which he borrowed from the 18th-century Chinese detective novel Dee Goong
+  An.
 excerpt: A collection of detective stories set in the Tang dynasty.
 tags:
-  - short-stories
+  - short stories
   - dutch
   - reading
   - china

@@ -1,11 +1,19 @@
 ---
 title: The Martian
-date: "2015-10-31T00:00:00.000Z"
+date: 2015-10-31T00:00:00.000Z
 writer: Andy Weir
-bio: ">-"
-excerpt: ">-"
+bio: >-
+  Andy Weir (b. 1972) was born in Davis, California, and grew up in Livermore,
+  California. His father, John Weir, was a physicist at Lawrence Livermore
+  National Laboratory, and his mother was an electrical engineer. He was an only
+  child, and his parents divorced when he was 8. Weir grew up reading classic
+  science fiction such as the works of Arthur C. Clarke and Isaac Asimov. At the
+  age of 15, he began working as a computer programmer for Sandia.
+excerpt: >-
+  Watney's crew strands him on Mars after they believe he is dead, killed in a
+  giant dust storm. He must make do.
 tags:
-  - science-fiction
+  - science fiction
   - fiction
   - american
   - reading
