@@ -1,18 +1,11 @@
 ---
 title: The Time Machine
-date: 2018-07-24T00:00:00.000Z
+date: "2018-07-24T00:00:00.000Z"
 writer: H.G. Wells
-bio: >-
-  Herbert George Wells (21 September 1866 – 13 August 1946) was an English
-  writer, prolific in many genres. He wrote more than forty novels and dozens of
-  short stories. His non-fiction output included works of social commentary,
-  politics, history, popular science, satire, biography, and autobiography.
-  Wells is most known today for his groundbreaking science fiction novels; he
-  has sometimes been called the "father of science fiction", a title that has
-  also been given to Jules Verne and Hugo Gernsback.
+bio: ">-"
 excerpt: A classic science fiction novel by H.G. Wells published in 1895.
 tags:
-  - science fiction
+  - science-fiction
   - british
   - fiction
   - hkbc
