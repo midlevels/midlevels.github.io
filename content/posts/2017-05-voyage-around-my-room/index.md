@@ -1,25 +1,15 @@
 ---
 title: Voyage Around My Room
-date: 2017-05-26T00:00:00.000Z
+date: "2017-05-26T00:00:00.000Z"
 writer: Xavier de Maistre
-bio: >-
-  Xavier de Maistre (10 October 1763 – 12 June 1852) of Savoy (then part of the
-  Kingdom of Piedmont-Sardinia) was a military man and author. The younger
-  brother of Joseph de Maistre, a noted philosopher and counter-revolutionary,
-  Xavier was born to an aristocratic family at Chambéry in October 1763. He
-  served when young in the army of Piedmont-Sardinia, and in 1790 wrote his
-  fantasy Voyage autour de ma chambre ("Voyage Around My Room", published 1794),
-  when he was under arrest in Turin as the consequence of a duel.
-excerpt: >-
-  A somewhat privileged man confined to a room in a house as punishment for
-  taking part in a duel. How to pass the hours? He takes a journey around his
-  room, of course. As one does. And writes about it creatively, of course.
+bio: ">-"
+excerpt: ">-"
 tags:
   - autobiography
   - french
   - non-fiction
   - reading
-  - travel writing
+  - travel-writing
 og_image: og_image.jpg
 ---
 
