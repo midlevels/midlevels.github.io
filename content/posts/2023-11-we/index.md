@@ -1,14 +1,11 @@
 ---
 title: We
-date: 2023-11-18T00:00:00.000Z
+date: "2023-11-18T00:00:00.000Z"
 writer: Yevgeny Zamyatin
-bio: >-
-  Yevgeny Ivanovich Zamyatin (1 February 1884 – 10 March 1937), sometimes
-  anglicized as Eugene Zamiatin, was a Russian author of science fiction,
-  philosophy, literary criticism, and political satire.
-excerpt: 'The book that influenced Orwell, Huxley and Rand.'
+bio: ">-"
+excerpt: "The book that influenced Orwell, Huxley and Rand."
 tags:
-  - science fiction
+  - science-fiction
   - fiction
   - russian
   - hkbc
