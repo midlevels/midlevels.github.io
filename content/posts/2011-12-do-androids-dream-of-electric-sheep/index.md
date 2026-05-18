@@ -1,23 +1,11 @@
 ---
-title: Do Androids Dream of Electric Sheep?
-date: 2011-12-21T00:00:00.000Z
+title: "Do Androids Dream of Electric Sheep?"
+date: "2011-12-21T00:00:00.000Z"
 writer: Philip K. Dick
-bio: >-
-  Philip Kindred Dick (December 16, 1928 – March 2, 1982) was an American
-  science fiction short story writer and novelist. He wrote 45 novels and about
-  121 short stories, most of which appeared in science fiction magazines. His
-  fiction explored varied philosophical and social questions such as the nature
-  of reality, perception, human nature, and identity, and commonly featured
-  characters struggling against alternate realities, illusory environments,
-  monopolistic corporations, drug abuse, authoritarian governments, and altered
-  states of consciousness. He is considered one of the most important figures in
-  20th-century science fiction.
-excerpt: >-
-  The central protagonist is Rick Deckard. Deckard is a bounty hunter who
-  retires rogue androids, known as replicants. Note - this would make a great
-  movie.
+bio: ">-"
+excerpt: ">-"
 tags:
-  - science fiction
+  - science-fiction
   - fiction
   - american
   - hkbc
