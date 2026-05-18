@@ -5,7 +5,7 @@ date: 2024-07-27
 tags:
   - reading
   - american
-  - science fiction
+  - science-fiction
 excerpt: Hard sci-fi from the author of The Martian.
 ---
 
@@ -19,4 +19,4 @@ Saying too much here would definitely introduce spoilers, so I'll limit my comme
 -  A unique propulsion system is discovered and deployed for the Hail Mary
 -  Final destination for the Hail Mary lies beyond our solar system
 
-I enjoyed it more than *The Martian* for the simple reason of how Ryland Grace (the junior high science teacher) "sciences" his way out of much more intricate problems, but, on top of that, uses his teaching know-how to sync-up empathically with a non-human lifeform. 
+I enjoyed it more than *The Martian* for the simple reason of how Ryland Grace (the junior high science teacher) "sciences" his way out of much more intricate problems, but, on top of that, uses his teaching know-how to sync-up empathically with a non-human lifeform.
