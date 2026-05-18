@@ -17,7 +17,7 @@ bio: >-
 excerpt: his third collection of stories and a finalist for the Pulitzer Prize
 tags:
   - american
-  - short stories
+  - short-stories
   - fiction
   - hkbc
   - reading

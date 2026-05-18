@@ -17,7 +17,7 @@ excerpt: >-
   quandaries only he could imagine.
 tags:
   - science fiction
-  - short stories
+  - short-stories
   - american
   - reading
 ---

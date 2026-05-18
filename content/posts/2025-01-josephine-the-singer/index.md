@@ -4,7 +4,7 @@ date: 2025-01-14
 writer: Franz Kafka
 tags:
   - fiction
-  - short stories
+  - short-stories
   - hkbc
   - reading
 excerpt: Narrated by fellow mouse, who reflects on Josephine's (a mouse) significance within their society. 

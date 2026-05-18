@@ -10,7 +10,7 @@ bio: >-
   An.
 excerpt: A collection of detective stories set in the Tang dynasty.
 tags:
-  - short stories
+  - short-stories
   - dutch
   - reading
   - china

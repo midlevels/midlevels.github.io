@@ -6,7 +6,7 @@ excerpt: >-
   explores the concept of disorder through a chaotic New Year's Eve party; other
   stories included in the volume
 tags:
-  - short stories
+  - short-stories
   - american
   - hkbc
   - reading

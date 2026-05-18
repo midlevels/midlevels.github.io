@@ -13,7 +13,7 @@ bio: >-
 excerpt: Short tales by R.K. Narayan taking place in the fictional town of Malgudi.
 tags:
   - fiction
-  - short stories
+  - short-stories
   - indian
   - reading
 og_image: og_image.jpg

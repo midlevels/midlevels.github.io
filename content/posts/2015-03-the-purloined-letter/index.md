@@ -18,7 +18,7 @@ excerpt: 'The Purloined Letter begins with Dupin''s friend, the narrator, visiti
 tags:
   - american
   - fiction
-  - short stories
+  - short-stories
   - hkbc
   - reading
 ---

@@ -4,7 +4,7 @@ date: 2012-12-20T00:00:00.000Z
 writer: Julian Barnes
 tags:
   - british
-  - short stories
+  - short-stories
   - fiction
   - hkbc
   - reading

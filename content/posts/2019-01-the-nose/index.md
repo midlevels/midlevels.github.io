@@ -24,7 +24,7 @@ tags:
   - hkbc
   - reading
   - fiction
-  - short stories
+  - short-stories
   - russian
 ---
 

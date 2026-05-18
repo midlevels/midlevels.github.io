@@ -14,7 +14,7 @@ tags:
   - fiction
   - hkbc
   - reading
-  - short stories
+  - short-stories
 ---
 
 Leo Tolstoy wrote and published the novella _The Death of Ivan Ilyich_ in 1886. It tells the story of Ivan Ilyich, a high-ranking Russian bureaucrat, and his gradual realization of his own mortality as he faces a terminal illness.
