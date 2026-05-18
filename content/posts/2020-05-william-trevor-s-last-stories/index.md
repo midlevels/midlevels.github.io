@@ -1,20 +1,11 @@
 ---
 title: William Trevor's Last Stories
-date: 2020-05-20T00:00:00.000Z
+date: "2020-05-20T00:00:00.000Z"
 writer: William Trevor
-bio: >-
-  William Trevor Cox KBE (24 May 1928 – 20 November 2016) was an Irish novelist,
-  playwright, and short story writer. One of the elder statesmen of the Irish
-  literary world, he is widely regarded as one of the greatest contemporary
-  writers of short stories in the English language. Trevor won the Whitbread
-  Prize three times and was nominated five times for the Booker Prize, the last
-  for his novel Love and Summer (2009), which was also shortlisted for the
-  International Dublin Literary Award in 2011.
-excerpt: >-
-  The story about the piano teacher has stayed and will stay with me for a
-  while…
+bio: ">-"
+excerpt: ">-"
 tags:
-  - short stories
+  - short-stories
   - fiction
   - hkbc
   - reading
