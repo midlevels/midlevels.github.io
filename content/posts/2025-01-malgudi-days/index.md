@@ -1,23 +1,17 @@
 ---
 title: Malgudi Days
-date: 2025-01-01T00:00:00.000Z
+date: "2025-01-01T00:00:00.000Z"
 writer: R.K. Narayan
-bio: >-
-  Rasipuram Krishnaswami Narayanaswami (10 October 1906 – 13 May 2001), better
-  known as R. K. Narayan, was an Indian writer and novelist known for his work
-  set in the fictional South Indian town of Malgudi. He was a leading author of
-  early Indian literature in English along with Mulk Raj Anand and Raja Rao. In
-  1980, he was awarded the AC Benson Medal by the Royal Society of Literature,
-  and in 1981 he was made Honorary Member of the American Academy and Institute
-  of Arts and Letters.
+bio: ">-"
 excerpt: Short tales by R.K. Narayan taking place in the fictional town of Malgudi.
 tags:
   - fiction
-  - short stories
+  - short-stories
   - indian
   - reading
 og_image: og_image.jpg
 ---
+
 {% sizing "malgudi.webp", "60%", "Malgudi Days" %}
 
 _Malgudi Days_ by R.K. Narayan as translated by Jhumpa Lahiri. I'm going to take Lahiri's advice in the book's introduction and read one story per day for a month. 
@@ -44,4 +38,4 @@ In "Such Perfection" a sculptor renders a vision of Nataraja and asks a local te
 
 The priest stops by several other times begging not to open the small studio for public viewing. Nothing doing, and the sculptor sends him away. 
 
-One day the sculptor opens his doors and people come and gaze in wonder at the work. It gets dark, lighting strikes flare, thunder roars, and torrents of rain begin what would soon turn arid lands into floods, killing people and livestock. In the end, the sculptor is forced to break off part of his art and life resumes as it was. 
+One day the sculptor opens his doors and people come and gaze in wonder at the work. It gets dark, lighting strikes flare, thunder roars, and torrents of rain begin what would soon turn arid lands into floods, killing people and livestock. In the end, the sculptor is forced to break off part of his art and life resumes as it was.
