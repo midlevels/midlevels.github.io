@@ -1,13 +1,18 @@
 ---
 title: Stoner
-date: 2026-01-03T00:00:00.000Z
+date: 2026-01-03 00:00:00+00:00
 writer: John Williams
 excerpt: A farm boy becomes a university prof.
 tags:
-  - american
-  - hkbc
-  - reading
-  - fiction
+- american
+- hkbc
+- reading
+- fiction
+bio: John Edward Williams (August 29, 1922 – March 3, 1994) was an American author,
+  editor and professor. He is best known for his novels Butcher's Crossing (1960),
+  Stoner (1965), and Augustus (1972), which won a U.S. National Book Award. Stoner
+  has been described as a "perfect novel" and has enjoyed a resurgence in popularity
+  in the 21st century.
 ---
 It's all spoilers below, so get the book and read it. 
 

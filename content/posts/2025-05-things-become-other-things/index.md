@@ -1,16 +1,20 @@
 ---
 title: Things Become Other Things
-date: 2025-05-14T00:00:00.000Z
+date: 2025-05-14 00:00:00+00:00
 writer: Craig Mod
-excerpt: >-
-  The walk and the environs are the stage settings for the people Mod
-  encounters, who share this forgotten land south of Nara - the Kii peninsula.
+excerpt: The walk and the environs are the stage settings for the people Mod encounters,
+  who share this forgotten land south of Nara - the Kii peninsula.
 tags:
-  - non-fiction
-  - reading
-  - travel writing
-  - japan
+- non-fiction
+- reading
+- travel writing
+- japan
 og_image: og_image.jpg
+bio: Craig Mod (born 1979) is an American writer, designer, publisher and photographer
+  based between Tokyo, New York, and the mountains of California. He is known for
+  his essays on the future of books and publishing in the digital age, as well as
+  his long-distance walks in Japan and his newsletters about walking, creativity,
+  and place.
 ---
 This is a great book to own in its physical form, as numerous photos are interspersed throughout the essays on the natural beauty of Japan's Kii Peninsula and its disappearing villages and life. 
 

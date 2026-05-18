@@ -1,13 +1,20 @@
 ---
 title: Satantango
-date: "2026-04-17T07:55:00+08:00"
+date: '2026-04-17T07:55:00+08:00'
 writer: László Krasznahorkai
-excerpt: "László Krasznahorkai’s Satantango is a bleak, labyrinthine masterpiece that captures the slow-motion collapse of a Hungarian collective farm."
+excerpt: László Krasznahorkai’s Satantango is a bleak, labyrinthine masterpiece that
+  captures the slow-motion collapse of a Hungarian collective farm.
 tags:
-  - hkbc
-  - reading
-  - fiction
-  - hungarian
+- hkbc
+- reading
+- fiction
+- hungarian
+bio: László Krasznahorkai (born 5 January 1954) is a Hungarian writer, novelist and
+  screenwriter. Krasznahorkai is known for his difficult and demanding novels, often
+  labeled postmodern, which explore dystopian and melancholic themes. Several of his
+  works, including his novels Satantango (1985) and The Melancholy of Resistance (1989),
+  have been adapted into feature films by the director Béla Tarr. In 2025, he was
+  awarded the Nobel Prize in Literature.
 ---
 
 László Krasznahorkai’s *Satantango* is a bleak, labyrinthine masterpiece that captures the slow-motion collapse of a Hungarian collective farm. The novel is set in a desolate, rain-slicked landscape where the inhabitants are trapped in a state of perpetual decay, waiting for a miracle or a catastrophe. This sense of paralysis and the impending arrival of a "messiah" immediately evokes the shadow of Samuel Beckett. Much like *Waiting for Godot*, the villagers are suspended in an existential void, though Krasznahorkai twists this trope: in Satantango, the "Godot" figures—the manipulative Irimiás and his sidekick Petrina—actually arrive, only to accelerate the village’s descent into ruin.

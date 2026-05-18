@@ -1,13 +1,19 @@
 ---
 title: American Pastoral
-date: 2010-03-27T00:00:00.000Z
+date: 2010-03-27 00:00:00+00:00
 writer: Philip Roth
 tags:
-  - american
-  - fiction
-  - hkbc
-  - reading
+- american
+- fiction
+- hkbc
+- reading
 excerpt: The disintegration of the American Dream through the lens of one family.
+bio: Philip Milton Roth (March 19, 1933 – May 22, 2018) was an American novelist and
+  short story writer. He received the National Book Award, the PEN/Faulkner Award
+  (three times), and the Pulitzer Prize for Fiction. The Library of America has described
+  Roth as "unquestionably the greatest American novelist of the postwar era." His
+  celebrated works include Portnoy's Complaint, American Pastoral, The Human Stain,
+  and Everyman.
 ---
 
 Philip Roth wrote _American Pastoral_ in 1997. Set against the backdrop of post-World War II America, the story explores the disintegration of the American Dream through the lens of one family.
