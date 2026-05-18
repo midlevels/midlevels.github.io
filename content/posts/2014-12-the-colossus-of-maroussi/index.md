@@ -1,25 +1,13 @@
 ---
 title: The Colossus of Maroussi
-date: 2014-12-17T00:00:00.000Z
+date: "2014-12-17T00:00:00.000Z"
 writer: Henry Miller
-bio: >-
-  Henry Valentine Miller (December 26, 1891 – June 7, 1980) was an American
-  novelist, short story writer and essayist. He broke with existing literary
-  forms and developed a new type of semi-autobiographical novel that blends
-  character study, social criticism, philosophical reflection, stream of
-  consciousness, explicit language, sex, surrealist free association, and
-  mysticism. His most characteristic works of this kind are Tropic of Cancer,
-  Black Spring, Tropic of Capricorn, and the trilogy The Rosy Crucifixion, which
-  are based on his experiences in New York City and Paris, and all of which were
-  banned in the United States until 1961. He also wrote travel memoirs and
-  literary criticism and painted watercolors.
-excerpt: >-
-  The book chronicles Miller's experiences traveling through Greece in the late
-  1930s…
+bio: ">-"
+excerpt: ">-"
 tags:
   - non-fiction
   - history
-  - travel writing
+  - travel-writing
   - hkbc
   - reading
 og_image: og_image.jpg
