@@ -4,9 +4,9 @@ date: 2019-05-03
 writer: Donald Barthelme
 tags:
   - american
-  - short stories
+  - short-stories
   - reading
-excerpt: published in 2007, this book presents all of Barthelme’s previously unpublished and uncollected short fiction
+excerpt: "published in 2007, this book presents all of Barthelme’s previously unpublished and uncollected short fiction"
 ---
 
 Flying to America, first published in 2007, presents all of Barthelme’s previously unpublished and uncollected short fiction. For both devotees and those new to Barthelme’s playful irreverence, erudition, and unmatched imagination, this unprecedented survey offers a rare and wonderful treat.
