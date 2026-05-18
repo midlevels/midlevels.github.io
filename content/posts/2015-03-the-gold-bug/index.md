@@ -5,9 +5,9 @@ writer: Edgar Allen Poe
 tags:
   - american
   - fiction
-  - short stories
+  - short-stories
   - reading
-excerpt:  …the adventure of an unnamed narrator and his eccentric friend, William Legrand, as they search for buried treasure.
+excerpt: "…the adventure of an unnamed narrator and his eccentric friend, William Legrand, as they search for buried treasure."
 ---
 
 "The Gold Bug" is a short story written by Edgar Allan Poe. It follows the adventure of an unnamed narrator and his eccentric friend, William Legrand, as they search for buried treasure.
