@@ -32,16 +32,6 @@ function stripInlineMedia(content = "") {
         .replace(/<source\b[^>]*>/gi, "");
 }
 
-function stripRenderedMedia(content = "") {
-    return content
-        .replace(/<figure\b[^>]*>([\s\S]*?)<\/figure>/gi, (_match, inner) => stripInlineMedia(inner).trim())
-        .replace(/<picture\b[\s\S]*?<\/picture>/gi, "")
-        .replace(/<img\b[^>]*>/gi, "")
-        .replace(/<iframe\b[\s\S]*?<\/iframe>/gi, "")
-        .replace(/<source\b[^>]*>/gi, "")
-        .replace(/<a\b[^>]*>\s*<\/a>/gi, "")
-        .replace(/<p>\s*<\/p>/gi, "");
-}
 
  async function imageShortcode(src, alt = "Image", sizes = "100vw") {
     // Resolve the image path relative to the input directory
