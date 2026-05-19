@@ -4,7 +4,7 @@ import {
     InputPathToUrlTransformPlugin,
     HtmlBasePlugin
 } from "@11ty/eleventy";
-
+import Image from "@11ty/eleventy-img";
 import syntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight";
 import markdownIt from "markdown-it";
 import markdownItLinkAttributes from "markdown-it-link-attributes";
@@ -42,6 +42,32 @@ function stripRenderedMedia(content = "") {
         .replace(/<a\b[^>]*>\s*<\/a>/gi, "")
         .replace(/<p>\s*<\/p>/gi, "");
 }
+
+ async function imageShortcode(src, alt = "Image", sizes = "100vw") {
+    // Resolve the image path relative to the input directory
+    let metadata = await Image(src, {
+      widths: [480, 800],
+      formats: ["avif"],  // AVIF only for maximum compression
+      outputDir: "./_site/site_images/",
+      urlPath: "/site_images/",
+      
+      // AVIF quality settings
+      sharpAvifOptions: {
+        quality: 80,
+        effort: 6
+      }
+    });
+
+    let imageAttributes = {
+      alt,
+      sizes,
+      loading: "lazy",
+      decoding: "async",
+    };
+
+    return Image.generateHTML(metadata, imageAttributes);
+  }
+
 
 function hasExcludedPostTags(item) {
     return toArray(item.data?.tags).some(tag => tag === "extlink" || tag === "share");
