@@ -1,29 +1,17 @@
 ---
 title: The Swimmer
-date: 2025-11-01T00:00:00.000Z
+date: "2025-11-01T00:00:00+08:00"
 writer: John Cheever
-bio: >-
-  John William Cheever (May 27, 1912 – June 18, 1982) was an American short
-  story writer and novelist. He is sometimes called "the Chekhov of the
-  suburbs". His fiction is mostly set on the Upper East Side of Manhattan; the
-  Westchester suburbs; old New England villages based on various South Shore
-  towns around Quincy, Massachusetts, where he was born; and Italy, especially
-  Rome. His short stories included "The Enormous Radio", "Goodbye, My Brother",
-  "The Five-Forty-Eight", "The Country Husband", and "The Swimmer", and he also
-  wrote five novels: *The Wapshot Chronicle* (National Book Award, 1958), *The
-  Wapshot Scandal* (William Dean Howells Medal, 1965), *Bullet Park* (1969),
-  *Falconer* (1977) and a novella, *Oh What a Paradise It Seems* (1982).
-excerpt: >-
-  Ned Merrill is at a party and suddenly envisions himself as a great man about
-  to embark on a swim across the county by way of backyard pools in a tony
-  suburban NY community.
+excerpt: ">- Ned Merrill is at a party and suddenly envisions himself as a great man about to embark on a swim across the county by way of backyard pools in a tony suburban NY community."
 tags:
   - american
   - short-stories
   - hkbc
   - reading
   - fiction
+bio-john-cheever: "John William Cheever (May 27, 1912 – June 18, 1982) was an American short story writer and novelist. He is sometimes called \"the Chekhov of the suburbs\". His fiction is mostly set on the Upper East Side of Manhattan; the Westchester suburbs; old New England villages based on various South Shore towns around Quincy, Massachusetts, where he was born; and Italy, especially Rome. His short stories included \"The Enormous Radio\", \"Goodbye, My Brother\", \"The Five-Forty-Eight\", \"The Country Husband\", and \"The Swimmer\", and he also wrote five novels: *The Wapshot Chronicle* (National Book Award, 1958), *The Wapshot Scandal* (William Dean Howells Medal, 1965), *Bullet Park* (1969), *Falconer* (1977) and a novella, *Oh What a Paradise It Seems* (1982)."
 ---
+
 *The Swimmer* is John Cheever's best known story, and probably as anthologized as Fitzgerald's *The Diamond as Big as the Ritz* or Updike's *A &amp; P*. 
 
 Ned Merrill is at a party and suddenly envisions himself as a great man about to embark on a swim across the county by way of backyard pools in a tony suburban New York State community. He thinks of all of the family pools he'd have to navigate, and without any announcement, he, perhaps already a gin and tonic or two into his day, sets off.
