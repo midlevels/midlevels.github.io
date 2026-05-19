@@ -2,7 +2,7 @@
 title: The Swimmer
 date: "2025-11-01T00:00:00+08:00"
 writer: John Cheever
-excerpt: ">- Ned Merrill is at a party and suddenly envisions himself as a great man about to embark on a swim across the county by way of backyard pools in a tony suburban NY community."
+excerpt: Ned Merrill is at a party and suddenly envisions himself as a great man about to embark on a swim across the county by way of backyard pools in a tony suburban NY community.
 tags:
   - american
   - short-stories
