@@ -20,7 +20,7 @@ const eleventyComputed = {
 {% set bio = collections.all | getWriterBio(writer) %}
 {% if bio %}
 	<div class="writer-bio">{{ bio | renderMarkdown | safe }}
-		<p style="text-align: right">(likely via Wikipedia)</p>
+		<p style="text-align: right">(via Wikipedia)</p>
 	</div>
 {% endif %}
 {% set postslist = collections.all | getWriterPosts(writer) %}
