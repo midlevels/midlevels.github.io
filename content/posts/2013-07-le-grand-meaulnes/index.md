@@ -1,21 +1,16 @@
 ---
 title: Le Grand Meaulnes
-date: 2013-07-03T00:00:00.000Z
+date: "2013-07-03T00:00:00+08:00"
 writer: Alain Fournier
-bio: >-
-  Alain-Fournier, whose real name was Henri-Alban Fournier, was born on October
-  3, 1886, in La Chapelle-d’Angillon, France. He adopted the pen name
-  Alain-Fournier to distinguish himself from another writer named Henri-Alban
-  Fournier. He only wrote a single work, as he was killed in WWI.
-excerpt: >-
-  The novel revolves around Augustin Meaulnes, a young man from a rural
-  background who arrives at a boarding school in the village of Sainte-Agathe.
+excerpt: ">- The novel revolves around Augustin Meaulnes, a young man from a rural background who arrives at a boarding school in the village of Sainte-Agathe."
 tags:
   - fiction
   - french
   - hkbc
   - reading
+bio-alain-fournier: "Alain-Fournier, whose real name was Henri-Alban Fournier, was born on October 3, 1886, in La Chapelle-d’Angillon, France. He adopted the pen name Alain-Fournier to distinguish himself from another writer named Henri-Alban Fournier. He only wrote a single work, as he was killed in WWI."
 ---
+
 {% figure "images/le-grand-meaulnes.webp","Le Grand Meaulnes" %}
 
 _Le Grand Meaulnes_ revolves around Augustin Meaulnes, a young man from a rural background who arrives at a boarding school in the village of Sainte-Agathe. Meaulnes befriends a fellow student named François Seurel, who also serves as the narrator of the story.
@@ -31,7 +26,8 @@ _Le Grand Meaulnes_ is renowned for its lyrical prose, evocative descriptions, a
 About the author of *Le Grand Meaulnes*:
 
 
-<p>{% figure "./images/alain-fournier.webp", "Henri Alain-Fornier" %}
+
+<img src="./images/1779158173748.webp" alt="Uploaded image">
 
 
 Alain-Fournier, whose real name was Henri-Alban Fournier, was born on October 3, 1886, in La Chapelle-d'Angillon, France. He adopted the pen name Alain-Fournier to distinguish himself from another writer named Henri-Alban Fournier.
@@ -39,5 +35,3 @@ Alain-Fournier, whose real name was Henri-Alban Fournier, was born on October 3,
 Fournier's childhood experiences greatly influenced his writing. He grew up in a rural setting in central France, which served as the backdrop for the novel. Fournier's own boarding school experiences and his friendship with a fellow student formed the basis for the characters of Augustin Meaulnes and François Seurel in "Le Grand Meaulnes."
 
 Fournier died at the age of 27 during World War I. He enlisted in the French army in 1914 and served as a lieutenant. Official records have him as MIA in September the same year (during the Battle of the Meuse).
-
-  
