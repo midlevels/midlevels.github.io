@@ -27,7 +27,8 @@ About the author of *Le Grand Meaulnes*:
 
 
 
-<img src="./images/1779158173748.webp" alt="Uploaded image">
+
+<img src="./images/1779165531710.webp" alt="Uploaded image">
 
 
 Alain-Fournier, whose real name was Henri-Alban Fournier, was born on October 3, 1886, in La Chapelle-d'Angillon, France. He adopted the pen name Alain-Fournier to distinguish himself from another writer named Henri-Alban Fournier.
