@@ -181,15 +181,7 @@ export default async function (eleventyConfig) {
         return content;
     });
 
-    // Commented out to allow images to display
-    // eleventyConfig.addTransform("textOnlyMedia", (content, outputPath) => {
-    //     if (outputPath && outputPath.endsWith(".html")) {
-    //         return stripRenderedMedia(content);
-    //     }
-    //     return content;
-    // });
-
-    // Filter: Add .ffirst class to first <img> inside first <figure> – used in post.njk for 'reading'-tagged posts
+ 
     eleventyConfig.addFilter("addFfirstClass", function(content) {
         return (content || "").replace(/<figure[^>]*>[\s\S]*?<\/figure>/i, (figureBlock) => {
             return figureBlock.replace(/<img([^>]*?)(\s*\/?)>/i, (match, attrs, selfClose) => {
@@ -245,10 +237,7 @@ eleventyConfig.addFilter("htmlDateString", (dateObj) => {
             attrs: { class: "ext-link", target: "_blank", rel: "noopener noreferrer" },
         });
 
-    const stripRawHtmlMedia = (tokens, idx) => stripRenderedMedia(tokens[idx]?.content || "");
-    md.renderer.rules.image = () => "";
-    md.renderer.rules.html_block = stripRawHtmlMedia;
-    md.renderer.rules.html_inline = stripRawHtmlMedia;
+ 
 
     eleventyConfig.setLibrary("md", md);
 
