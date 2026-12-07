@@ -23,24 +23,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 24
-
-      - name: Install dependencies
-        run: npm install
-
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Build site
-        env:
-          ELEVENTY_RUN_MODE: build
-        run: npm run build:all
-
-      - name: Add .nojekyll
-        run: touch _site/.nojekyll
+      - name: Prepare static homepage
+        run: |
+          mkdir -p _site
+          cp index.html _site/index.html
+          cp .nojekyll _site/.nojekyll
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
