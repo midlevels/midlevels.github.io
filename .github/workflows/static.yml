@@ -30,7 +30,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html _site/index.html
-          cp .nojekyll _site/.nojekyll
+          touch _site/.nojekyll
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
